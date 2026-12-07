@@ -1,0 +1,13 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 24: Workshop: Run a Visitor Usability Test
+Resource: Visitor usability session worksheet
+Purpose: Record three separate end-to-end observations and choose fixes without inventing outcomes.
+
+Create a spreadsheet with a Visitor usability sessions tab. Columns: Participant | Device | Offer found | Offer understood | Form submitted | Asset accessed | Hesitation or confusion | Exact words or action | Help needed. Prepare three rows identified P1, P2, and P3. Assign at least one mobile and one desktop session; leave all outcomes blank until observed. For each journey outcome, enter completed, completed with difficulty, or not completed. Record only participant codes in this tab, not names or contact details.
+
+Facilitator opening: ‘I’m checking how this page works, not testing you. Please use it as you normally would and tell me what you’re looking for or wondering about. I’ll mostly stay quiet and take notes. You can stop at any time.’
+
+Participant task: ‘You’re looking for a useful checklist for your studio website. Starting from this page, decide whether it’s for you. If it is, request it and show me how you would open it.’ Give each participant the same private landing-page starting link and a separate test contact. Observe finding the offer, explaining it, submitting the form, and accessing the asset. If a participant asks for help, ask what they would try on their own; record any further help you give.
+
+Add a Fix decisions tab. Columns: Barrier | Evidence | Impact | Proposed change | Owner | Retest. Cite observed participant codes and devices in Evidence. Address blocked submission or asset access before minor preferences. Describe one checkable change per row. After changing the page, rerun the affected form-to-delivery path with a fresh test contact. Record whether the retest passed or failed, and transfer the dated check and its outcomes to your existing form-to-delivery test log. Leave unresolved barriers visible.
+
+Verified course plan date: 2026-10-31

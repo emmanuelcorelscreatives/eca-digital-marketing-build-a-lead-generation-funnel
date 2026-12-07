@@ -1,0 +1,49 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 54: Workshop: Diagnose a Funnel with Sample Data
+Resource: Synthetic funnel scorecard
+Purpose: Paste into A1 of a blank Google Sheets spreadsheet, then copy B1:B29 into C1, D1, and E1 to work the three separate scenarios.
+
+Metric	Baseline
+Sessions	600
+Accepted submissions	30
+Duplicate submissions	0
+Unique accepted leads	=B3-B4
+Confirmed subscribers	24
+Qualified leads	12
+Booked calls	6
+Customers	3
+Media spend	1200
+Labor cost	600
+Revenue per customer	3000
+Specified acquisition cost	=B10+B11
+Attributed revenue	=B9*B12
+Accepted submissions / sessions	=B3/B2
+Unique leads / sessions	=B5/B2
+Confirmed / unique leads	=B6/B5
+Qualified / unique leads	=B7/B5
+Booked / qualified	=B8/B7
+Customers / booked	=B9/B8
+Customers / qualified	=B9/B7
+Media cost / unique lead	=B10/B5
+Fully loaded cost / unique lead	=B13/B5
+Cost / qualified lead	=B13/B7
+Fully loaded cost / customer	=B13/B9
+Media ROAS	=B14/B10
+Contribution after acquisition costs	=B14-B13
+Media cost / accepted submission	=B10/B3
+Unique leads not qualified	=B5-B7
+
+After copying the baseline column, change C1 to One customer and C9 to 1. Change D1 to Doubled labor and D11 to 1200. Change E1 to Six duplicates and E4 to 6. Format rows 15–21 as percentages. Format rows 10–14, 22–25, 27, and 28 as US-dollar currency. Leave row 26 as a number and read it as a multiple.
+
+Checks, in column order Baseline | One customer | Doubled labor | Six duplicates:
+Unique accepted leads: 30 | 30 | 30 | 24
+Qualified / unique leads: 40% | 40% | 40% | 50%
+Fully loaded cost / unique lead: $60 | $60 | $80 | $75
+Cost / qualified lead: $150 | $150 | $200 | $150
+Fully loaded cost / customer: $600 | $1,800 | $800 | $600
+Attributed revenue: $9,000 | $3,000 | $9,000 | $9,000
+Media ROAS: 7.5 | 2.5 | 7.5 | 7.5
+Contribution after acquisition costs: $7,200 | $1,200 | $6,600 | $7,200
+
+The duplicate scenario assumes that six accepted submissions repeat existing contacts, that the remaining 24 contacts are distinct, and that all 24 confirmed subscribers are distinct members of the same cohort. The customer scenarios assume $3,000 of attributed revenue per customer. Contribution subtracts only the two specified acquisition costs.
+
+Verified course plan date: 2026-10-31

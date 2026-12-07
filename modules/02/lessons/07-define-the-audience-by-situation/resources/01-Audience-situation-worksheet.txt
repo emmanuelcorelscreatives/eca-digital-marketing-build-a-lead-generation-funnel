@@ -1,0 +1,27 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 7: Define the Audience by Situation
+Resource: Audience situation worksheet
+Purpose: Draft and check one five-part audience profile for the course funnel.
+
+WORKING AUDIENCE PROFILE
+
+Role: [Who encounters the problem? Who can decide whether to buy? If different people, name both.]
+Trigger: [What event or change makes the problem timely?]
+Current workaround: [What does this person do today instead? Use actions, not a claim that they have no solution.]
+Buying constraints: [What approval, cost, time, setup, or ongoing-work limits affect this decision? Mark unknown details as unknown.]
+Desired outcome: [What can the person do when the situation improves? Describe progress rather than a product purchase.]
+
+CHECK YOUR DRAFT
+- Does the trigger describe a specific situation rather than a general wish?
+- Is the workaround something a person could actually do?
+- Are the constraints tied to this buying decision?
+- Does the outcome answer the problem raised by the trigger?
+- Do all five lines describe the same audience and situation?
+
+FICTIONAL WORKED EXAMPLE
+Role: Owner of one independent fitness studio; decides whether to pay for website work and updates class information.
+Trigger: Schedules a new beginner class for six weeks from now, but the website still shows last season’s timetable.
+Current workaround: Posts class times on Instagram and replies to timetable questions by direct message.
+Buying constraints: Can approve a purchase, but needs a price range and a short setup process; has no staff member to maintain the site.
+Desired outcome: Prospective members can find current class times and send an inquiry without waiting for a direct-message reply; the owner can keep the timetable accurate.
+
+Verified course plan date: 2026-10-31

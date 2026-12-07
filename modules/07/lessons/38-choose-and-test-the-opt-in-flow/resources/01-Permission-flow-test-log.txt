@@ -1,0 +1,20 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 38: Choose and Test the Opt-In Flow
+Resource: Permission-flow test log
+Purpose: Record the wording shown and the observed outcome for each owned-inbox test.
+
+Form location: __________
+Audience: __________
+Permission wording version: __________
+Exact permission choice shown: __________
+Date saved: __________
+Saved copy of wording: __________
+
+For each test, record: owned test address | form location | wording version | choice selected? | submission time and time zone | confirmation time and time zone | observed marketing status | sequence entry permitted? | evidence location.
+
+Test 1 — Leave the marketing choice empty and attempt submission. Record the actual validation response. Do not count an unsuccessful submission as a signup.
+Test 2 — Submit with the choice selected using a fresh owned address; do not click the confirmation link. Record the observed status and whether sequence entry is blocked.
+Test 3 — Submit with the choice selected using another fresh owned address; click the confirmation link. Check the contact profile, form wording, permission, and observed timestamps before marking sequence entry permitted.
+
+Entry rule for this example: selected email-marketing permission AND completed confirmation. Keep checklist access independent of this rule.
+
+Verified course plan date: 2026-10-31

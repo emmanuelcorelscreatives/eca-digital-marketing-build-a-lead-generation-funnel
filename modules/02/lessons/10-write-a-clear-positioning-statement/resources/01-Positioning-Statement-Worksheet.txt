@@ -1,0 +1,106 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 10: Write a Clear Positioning Statement
+Resource: Positioning Statement Worksheet
+Purpose: Guide the learner from customer evidence to one focused positioning statement and a fair comparison with two realistic alternatives.
+
+POSITIONING STATEMENT WORKSHEET
+
+1. OFFER CONTEXT
+Business or service:
+Offer being positioned:
+Relevant audience-profile reference:
+Relevant voice-of-customer sheet rows or source links:
+
+2. FOUR POSITIONING ELEMENTS
+
+Audience
+Name one recognizable customer group. Include a useful situation or constraint when it affects fit.
+Working text:
+Evidence note:
+
+Problem
+Name one customer problem that the offer can directly address. Describe the customer’s difficulty, not only the business symptom.
+Working text:
+Evidence note:
+
+Outcome
+Describe the improved situation the offer can reasonably support. Avoid guarantees or numerical results without suitable evidence.
+Working text:
+Evidence note:
+
+Credible reason
+Name the truthful process, specialization, capability, delivery method, constraint, or feature combination that makes the offer a plausible choice.
+Working text:
+Evidence note:
+
+3. FIRST DRAFT
+Formula: For [audience] who [problem], [offer] supports [outcome] by [credible reason].
+
+Draft statement:
+
+4. ALTERNATIVE COMPARISON
+
+Alternative 1:
+Best fit:
+Primary advantage:
+Key tradeoff:
+Relevant customer choice criterion:
+
+Alternative 2:
+Best fit:
+Primary advantage:
+Key tradeoff:
+Relevant customer choice criterion:
+
+Positioned offer:
+Best fit:
+Primary advantage:
+Key tradeoff or boundary:
+Relevant customer choice criterion:
+
+5. REVISION CHECK
+[ ] The statement names one specific audience.
+[ ] The problem is recognizable from the customer’s situation.
+[ ] The outcome describes a meaningful improved situation.
+[ ] The outcome stays within the offer’s reasonable influence.
+[ ] The credible reason is specific and truthfully deliverable.
+[ ] The reason matters to the selected audience.
+[ ] The two alternatives are realistic and described fairly.
+[ ] The position has a clear boundary or tradeoff.
+[ ] Unsupported words such as best, leading, unique, highest-converting, or guaranteed have been removed.
+[ ] A reader can point to the audience, problem, outcome, and credible reason in the final statement.
+
+6. FINAL POSITIONING STATEMENT
+
+Final statement:
+
+Why the intended customer might choose this position instead of Alternative 1:
+
+Why the intended customer might choose this position instead of Alternative 2:
+
+What this position deliberately does not try to be:
+
+COMPLETED FICTIONAL EXAMPLE
+
+Audience: Independent fitness-studio owners with an existing website and online booking.
+Problem: New visitors struggle to choose and book a suitable first class.
+Outcome: A clearer path from class interest to trial booking.
+Credible reason: The service organizes the site around the studio’s real schedule and intro offer while retaining working booking tools when practical.
+
+Alternative 1: Edit the current site without outside help.
+Best fit: The owner has time, tool confidence, and a clear visitor journey.
+Primary advantage: Direct control with little outside spending.
+Key tradeoff: The owner supplies the diagnosis, decisions, and implementation time.
+
+Alternative 2: Hire a generalist web designer.
+Best fit: The studio needs a broad brand project or full website rebuild.
+Primary advantage: Flexible support across a wide scope.
+Key tradeoff: The studio may need to define its first-visit journey and booking constraints.
+
+Positioned offer: Focused fitness-studio website service.
+Best fit: The studio has working systems but an unclear first-visit path.
+Primary advantage: A focused journey built around current operations.
+Key tradeoff: A narrower scope than a broad rebrand or custom platform.
+
+Final statement: For independent fitness-studio owners with an existing site and online booking whose new visitors struggle to choose and book a suitable first class, the website service supports a clearer path from class interest to trial booking by organizing the site around the studio’s real schedule and intro offer while retaining working booking tools when practical.
+
+Verified course plan date: 2026-10-31

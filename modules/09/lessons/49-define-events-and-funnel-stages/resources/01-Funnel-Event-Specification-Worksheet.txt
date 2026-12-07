@@ -1,0 +1,38 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 49: Define Events and Funnel Stages
+Resource: Funnel Event Specification Worksheet
+Purpose: Provides a reusable event-definition template and the completed worked example for the six required funnel milestones.
+
+BLANK TEMPLATE
+
+Funnel stage	Event name	Precise trigger	Entity counted	Source of truth	Owner	Timestamp	Exclusions or reversals
+Page visit							
+Accepted submission							
+Confirmed subscriber							
+Qualified lead							
+Booked call							
+Customer							
+
+COMPLETED WORKED EXAMPLE
+
+Funnel stage	Event name	Precise trigger	Entity counted	Source of truth	Owner	Timestamp	Exclusions or reversals
+Page visit	page_view	Web analytics records a page_view where the page path equals /fitness-checklist.	Event occurrence	Web analytics property	Marketing	Analytics event timestamp	Reloads may create additional events; this event does not create a lead.
+Accepted submission	lead_submission_accepted	The form service validates the required fields and stores the submission with an accepted status.	Accepted submission	Form submission log	Marketing operations	Submission accepted time	Exclude button clicks, validation errors, rejected forms, and success pages without a stored record.
+Confirmed subscriber	marketing_subscription_confirmed	The email platform changes the contact's marketing status to confirmed or subscribed after the required opt-in step.	Contact	Email platform permission record	Email owner	Confirmation timestamp	Exclude pending, unsubscribed, and suppressed contacts.
+Qualified lead	lead_qualified	The contact record changes to Qualified after the documented qualification rule is checked.	Contact	Contact management record	Sales owner	Qualification status-change time	Worked-example rule: owns or manages a fitness studio and plans to improve lead follow-up within 90 days. Asset activity alone does not qualify the contact. Record a reason if later disqualified.
+Booked call	fit_assessment_booked	The scheduling system creates a confirmed booking for the Fit Assessment Call.	Booking	Scheduling system booking record	Sales owner	Booking created time	Exclude link clicks and unfinished bookings. Keep the original event and update the current status if canceled or rescheduled. Booking is not attendance or completion.
+Customer	customer_paid	The billing system records the first successful payment for the paid service and links it to the contact.	Customer or order	Billing system paid record	Finance or sales operations	Payment success time	Exclude verbal agreements, proposals, checkout visits, and browser thank-you pages. Keep the payment event and define the current stage after a refund or reversal.
+
+QUALITY CHECK
+
+1. Every milestone has one observable trigger.
+2. Every milestone has one authoritative source of truth.
+3. The trigger states the system action, required condition, and stored result.
+4. Browser activity is not used as proof of consent, qualification, booking, or payment.
+5. Accepted submissions and confirmed subscribers are separate milestones.
+6. Qualification uses the documented rule rather than subjective interest.
+7. A booked call is not treated as an attended or completed call.
+8. Customer status uses the business's chosen payment or contract rule consistently.
+9. Every row has an accountable owner and a source-generated timestamp.
+10. Historical events are preserved when a current stage is canceled, reversed, or disqualified.
+
+Verified course plan date: 2026-10-31

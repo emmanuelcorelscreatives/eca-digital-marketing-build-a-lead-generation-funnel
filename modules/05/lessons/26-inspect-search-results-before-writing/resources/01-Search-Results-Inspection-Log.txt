@@ -1,0 +1,92 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 26: Inspect Search Results Before Writing
+Resource: Search Results Inspection Log
+Purpose: Record a reproducible search-results review, identify dominant formats and recurring questions, and document one provisional content gap.
+
+SEARCH RESULTS INSPECTION LOG
+
+1. SEARCH SETUP
+Exact query: ______________________________________________
+Review date, YYYY-MM-DD: __________________________________
+Search engine: _____________________________________________
+Market, country or city and region: _________________________
+Language: __________________________________________________
+Device type: _______________________________________________
+Signed in or signed out: ___________________________________
+
+2. OBSERVATION BOUNDARY
+Choose and record one boundary before counting.
+Boundary used: _____________________________________________
+Suggested boundary: First ten non-sponsored results and every result module encountered before the tenth result.
+Sponsored-result rule: Record sponsored results separately from non-sponsored results.
+Counting rule: _____________________________________________
+Suggested counting rule: Count each carousel or grouped module once and count individual text results separately.
+
+3. RESULT-FORMAT TALLY
+Format | Count | Position or prominence notes
+Text guide | ______ | ______________________________________
+Video block | ______ | _____________________________________
+Image block | ______ | _____________________________________
+Discussion or forum | ______ | ______________________________
+Local map result | ______ | _________________________________
+Product result | ______ | __________________________________
+Downloadable file | ______ | ________________________________
+Related-question group | ______ | ___________________________
+AI Overview | ______ | _____________________________________
+Sponsored result | ______ | _________________________________
+Other: __________________ | ______ | ________________________
+
+Primary dominant format: ___________________________________
+Reason: ____________________________________________________
+Prominent secondary format: ________________________________
+Reason: ____________________________________________________
+
+4. RECURRING QUESTIONS
+Copy visible wording before assigning a broader theme.
+
+Exact question or phrase | Theme | Found in | Occurrences
+________________________ | _____ | ________ | ___________
+________________________ | _____ | ________ | ___________
+________________________ | _____ | ________ | ___________
+________________________ | _____ | ________ | ___________
+________________________ | _____ | ________ | ___________
+________________________ | _____ | ________ | ___________
+
+Possible source locations: Related questions, related searches, result title, snippet, video title, forum result, or another visible result element.
+
+Mark a theme as recurring only when it appears in at least two separate result elements or sources inside the recorded observation boundary.
+
+5. PROVISIONAL CONTENT GAP
+What do the visible results commonly cover?
+____________________________________________________________
+
+Which important audience need, constraint, decision, example, or format appears weak, scattered, or incomplete?
+____________________________________________________________
+
+What specific contribution could address that weakness?
+____________________________________________________________
+
+Gap-statement structure:
+The visible results commonly cover ________________________, but they appear weak or incomplete for ________________________. A useful contribution may be ________________________________.
+
+Completed gap statement:
+____________________________________________________________
+____________________________________________________________
+
+6. COMPLETION CHECK
+[ ] Exact query recorded
+[ ] Review date recorded
+[ ] Market and language recorded
+[ ] Device and search engine recorded
+[ ] Observation boundary recorded
+[ ] Counting rule used consistently
+[ ] Sponsored results kept separate
+[ ] Result formats tallied
+[ ] Primary and secondary formats identified
+[ ] Exact recurring-question wording preserved
+[ ] Recurring themes supported by at least two observations
+[ ] At least one provisional content gap written
+
+INTERPRETATION NOTE
+This log is a dated snapshot of visible search results under the recorded conditions. Use it to understand common result formats, repeated questions, and possible areas for a useful contribution. Do not treat the observations as exact search-demand measurements, ranking-difficulty scores, or predictions of future results.
+
+Verified course plan date: 2026-10-31

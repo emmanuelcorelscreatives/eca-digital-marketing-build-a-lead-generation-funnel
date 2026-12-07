@@ -1,0 +1,85 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 34: Keep Message Match from Source to Page
+Resource: Source-to-Page Message Match Audit
+Purpose: Compare the channel asset with the landing page, record necessary revisions, and identify irrelevant targeting before the pilot.
+
+SOURCE-TO-PAGE MESSAGE MATCH AUDIT
+
+Project or campaign: ______________________________
+Primary channel: _________________________________
+Landing page: ____________________________________
+Review date: _____________________________________
+
+INSTRUCTIONS
+1. Copy the current wording from the channel asset and landing page.
+2. Describe what an intended visitor would reasonably expect after seeing each statement.
+3. Mark each checkpoint Match or Revise.
+4. Write final wording that preserves one audience, problem, offer, and action.
+5. Record identifiable irrelevant audiences, searches, or placements that can be removed using the controls available in your channel.
+
+AUDIT TABLE
+
+Checkpoint: Channel intent
+Current wording or selected intent: _________________________________
+What the intended visitor expects: _________________________________
+Match or revise: _________________________________
+Final wording or intent: _________________________________
+
+Checkpoint: Source message
+Current wording: _________________________________
+What the intended visitor expects after clicking: _________________________________
+Match or revise: _________________________________
+Final wording: _________________________________
+
+Checkpoint: Landing-page headline
+Current wording: _________________________________
+Does it confirm the source message immediately? _________________________________
+Match or revise: _________________________________
+Final wording: _________________________________
+
+Checkpoint: Offer promise
+Current wording: _________________________________
+What will the visitor actually receive or be able to do? _________________________________
+Match or revise: _________________________________
+Final wording: _________________________________
+
+Checkpoint: CTA
+Current wording: _________________________________
+Action the visitor expects to take: _________________________________
+Match or revise: _________________________________
+Final wording: _________________________________
+
+Checkpoint: Targeting exclusions
+Current audience, searches, placements, groups, or lists: _________________________________
+Identifiable irrelevant intent: _________________________________
+Available exclusion control: _________________________________
+Exclusions to add: _________________________________
+
+FINAL CONTINUITY TEST
+Complete these statements using your final wording:
+
+My intended visitor wants: _________________________________________
+Before clicking, the visitor sees: __________________________________
+On arrival, the headline confirms: __________________________________
+The offer promises: _______________________________________________
+The CTA asks the visitor to: _______________________________________
+
+Mark each statement Yes or No:
+[ ] The intended person will recognize their situation.
+[ ] The source and landing page frame the same problem.
+[ ] The landing-page headline confirms the visitor reached the expected page.
+[ ] The offer stays within the scope promised by the source.
+[ ] The CTA performs the action implied before the click.
+[ ] Obvious irrelevant audiences, searches, or placements have been removed where the channel allows.
+
+WORKED EXAMPLE
+Channel intent: Studio owner seeking more inquiries through an existing website.
+Source message: Fitness Studio Lead Checklist.
+Landing-page headline: Find Website Gaps That May Be Reducing Your Fitness Studio Inquiries.
+Offer promise: Review 10 website conversion points and choose your first fix.
+CTA: Get the Checklist.
+Example irrelevant search intents: personal trainer jobs; fitness certification; workout plan; gym membership near me.
+
+REVISION RULE
+If one checkpoint fails, revise the smallest conflicting element first. Do not expand or redesign the offer merely to make an unrelated source message appear accurate.
+
+Verified course plan date: 2026-10-31

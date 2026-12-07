@@ -1,0 +1,73 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 42: Workshop: Test Consent and Exit Paths
+Resource: Consent and Exit Test Log
+Purpose: Record controlled-contact evidence and a defensible result for each permission and exit path.
+
+Use a different owned inbox address for every row. Record actual observations; leave a result open until the delayed-send window has passed.
+
+Test setup
+Private form: __________
+Test-only workflow: __________
+Entry group: __________
+Converted or excluded group: __________
+Delay before later test message: __________
+Test date and time zone: __________
+Permission wording or version displayed on form: __________
+
+Case: Unconfirmed
+Owned test address: __________
+Entry reason and form submission time: __________
+Confirmation link clicked? No
+Contact status observed and time: __________
+Confirmation request received and time: __________
+Workflow Activity search result: __________
+First marker received and time: __________
+Later marker received after delay and time: __________
+Other promised asset delivery, if applicable: __________
+Expected follow-up: Neither marker
+Result and evidence location: __________
+
+Case: Confirmed
+Owned test address: __________
+Entry reason and form submission time: __________
+Confirmation click time and evidence: __________
+Contact status and entry-group membership: __________
+Workflow Activity while waiting: __________
+First marker received and time: __________
+Later marker received and time: __________
+Workflow Activity after delay: __________
+Expected follow-up: One first marker and one later marker, both after confirmation
+Result and evidence location: __________
+
+Case: Unsubscribed
+Owned test address: __________
+Confirmation click time and evidence: __________
+First marker received and time: __________
+Unsubscribe action and time: __________
+Contact status after action: __________
+Workflow cancellation evidence and time: __________
+Later marker received after delay? __________
+Expected follow-up: First marker permitted; no later marker after unsubscribe
+Result and evidence location: __________
+
+Case: Converted
+Owned test address: __________
+Confirmation click time and evidence: __________
+First marker received and time: __________
+Conversion action and time: __________
+Was the converted group set by the connected action or manually for an exit-rule-only test? __________
+Converted-group membership observed and time: __________
+Workflow cancellation evidence and time: __________
+Later marker received after delay? __________
+Expected follow-up: No later marker after conversion exit
+Result and evidence location: __________
+
+Optional pre-converted entry case
+Separate owned test address: __________
+Converted-group membership established at: __________
+Attempted eligible entry at: __________
+Workflow Activity result: __________
+Messages received: __________
+
+For any mismatch, record the contact, exact step, timestamp, observed message or status, suspected cause, fix, fresh retest address, and retest result. Do not mark a connected conversion path as passed when only manual group membership was tested.
+
+Verified course plan date: 2026-10-31

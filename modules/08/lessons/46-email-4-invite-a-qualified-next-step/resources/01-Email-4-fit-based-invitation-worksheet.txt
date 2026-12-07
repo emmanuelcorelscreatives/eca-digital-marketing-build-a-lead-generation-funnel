@@ -1,0 +1,41 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 46: Email 4: Invite a Qualified Next Step
+Resource: Email 4 fit-based invitation worksheet
+Purpose: Draft a fourth email whose invitation, qualification, offer, and click expectations agree.
+
+Fill these in before writing:
+Audience and situation: ______
+Who can decide whether to pursue the paid step: ______
+Who should keep the free asset without requesting a call: ______
+What the consultation or paid offer includes: ______
+What it does not include: ______
+Actual destination after the click: ______
+Information requested there: ______
+What appears immediately after the action: ______
+What response follows, from whom, and under what conditions: ______
+Any genuine price or availability information you will state: ______
+
+Draft:
+Subject: ______
+Preview: ______
+
+Hi,
+
+You’ve got [lead asset]. If you [specific audience situation], [reason this next step might help].
+
+[Consultation or paid next step] is for [suitable prospect and decision constraint]. If [not ready or not suitable], [permission to keep using the free asset].
+
+[Describe what happens in the consultation or what the paid offer includes]. [State a meaningful boundary]. [Explain when and how the paid step would be discussed].
+
+If you’d like to explore that, choose [one action]. The link opens [actual destination], where you’ll [required action or information]. After you [submit or book], [accurate immediate result]. Then [accurate follow-up]. [Clarify whether clicking or submitting creates a booking or purchase].
+
+[One action, using the same wording]
+
+[Graceful close for someone who does not take the next step.]
+
+[Sender name]
+
+Read before using: Does the role and situation identify a suitable prospect? Is the paid step described without an invented result? Does the email describe the actual destination and what follows? Is there only one primary action? Are availability, deadlines, price, and response promises genuine? Can someone decline and still use the lead asset?
+
+Further reading: Google’s instructions for creating and editing a Google Docs document. ([support.google.com](https://support.google.com/docs/answer/7068618?hl=en-GB)) Federal Trade Commission guidance on truthful, evidence-based advertising claims. ([ftc.gov](https://www.ftc.gov/business-guidance/advertising-marketing))
+
+Verified course plan date: 2026-10-31

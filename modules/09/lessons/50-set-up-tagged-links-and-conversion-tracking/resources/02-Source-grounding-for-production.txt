@@ -1,0 +1,7 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 50: Set Up Tagged Links and Conversion Tracking
+Resource: Analytics and Tag Manager learner references
+Purpose: Product references for checking a training analytics setup. These describe platform behavior, not a completed verification in your property.
+
+Google Analytics specifies utm_source, utm_medium, and utm_campaign for custom campaign URLs and recommends consistent, case-sensitive naming. ([support.google.com](https://support.google.com/analytics/answer/10917952?hl=en-4)) Google Analytics lists generate_lead for a submitted form or information request. ([support.google.com](https://support.google.com/analytics/answer/9267735?afsrc=1)) Google Tag Manager supports a Custom Event trigger driven by a dataLayer.push event. ([support.google.com](https://support.google.com/tagmanager/answer/7679219?hl=en-MM)) Tag Manager Preview connects to Tag Assistant for inspecting which tags fire. ([support.google.com](https://support.google.com/tagmanager/answer/6107056?cbid=1mmu9sz399m34&ctx=cb&hl=en&src=cb)) Google Analytics DebugView displays events from a debug-enabled device, and its Events administration supports marking an event as a key event. ([support.google.com](https://support.google.com/analytics/answer/7201382?hl=en-40))
+
+Verified course plan date: 2026-10-31

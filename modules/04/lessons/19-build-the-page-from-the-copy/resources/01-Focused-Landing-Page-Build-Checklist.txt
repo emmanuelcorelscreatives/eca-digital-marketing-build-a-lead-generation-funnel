@@ -1,0 +1,73 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 19: Build the Page from the Copy
+Resource: Focused Landing Page Build Checklist
+Purpose: Use this checklist while transferring an approved copy pack into a page builder without changing its message or introducing competing actions.
+
+FOCUSED LANDING PAGE BUILD CHECKLIST
+
+PAGE SETUP
+[ ] Create a new blank page on the authorized private or test website.
+[ ] Give the page a recognizable internal title.
+[ ] Apply a focused landing-page template.
+[ ] Remove unrelated header navigation, footer links, social icons, and sample content.
+[ ] Keep the page-content block required by the template.
+
+APPROVED MESSAGE ORDER
+[ ] Opening headline and supporting promise
+[ ] Primary action button
+[ ] Benefits or practical outcomes
+[ ] Lead-asset preview
+[ ] Audience-fit section
+[ ] Approved proof or process explanation
+[ ] Objection-handling section
+[ ] Form heading and delivery expectation
+[ ] Approved form fields and optional marketing choice
+[ ] Form submit button
+
+READABLE HIERARCHY
+[ ] Use one Heading 1 for the main page headline.
+[ ] Use Heading 2 for each major section heading.
+[ ] Keep related paragraphs and lists inside the same section container.
+[ ] Use a List block for related bullets.
+[ ] Keep body paragraphs visually subordinate to headings.
+[ ] Use consistent content width throughout the page.
+
+SPACING AND SECTIONS
+[ ] Use Group or section containers to organize the page.
+[ ] Apply consistent side padding.
+[ ] Apply consistent vertical padding to comparable sections.
+[ ] Keep headings close to their supporting content.
+[ ] Leave clear separation between different sections.
+[ ] Remove empty paragraphs and unnecessary Spacer blocks.
+
+ONE PRIMARY ACTION
+Primary action: ______________________________________
+Button label: ________________________________________
+Form-section anchor: __________________________________
+
+[ ] Use the same primary-action wording on every prominent button.
+[ ] Link page buttons to the form section or the approved conversion destination.
+[ ] Give every primary button the same visual treatment.
+[ ] Remove buttons for unrelated resources, services, or actions.
+[ ] Keep the approved form submit label.
+
+FORM IMPLEMENTATION
+[ ] Add only the approved fields.
+[ ] Mark only the approved fields as required.
+[ ] Include the approved delivery-expectation copy.
+[ ] Include the approved optional marketing choice.
+[ ] Remove unused fields supplied by the form template.
+
+FINAL DESKTOP BUILD PASS
+[ ] Open List View or the builder's structure panel.
+[ ] Confirm that the sections remain in the approved order.
+[ ] Confirm that there is only one Heading 1.
+[ ] Confirm that major sections use Heading 2.
+[ ] Remove unused template blocks and sample content.
+[ ] Preview the complete page at desktop width.
+[ ] Publish the page on the private test site.
+[ ] Click every page button and confirm that it reaches the intended form or conversion destination.
+
+COMPLETION STATEMENT
+The approved copy is implemented as one focused landing page with readable hierarchy, clear buttons, consistent spacing, and one primary conversion action.
+
+Verified course plan date: 2026-10-31

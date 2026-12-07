@@ -1,0 +1,7 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 51: Validate Tracking and Reconcile Records
+Resource: Tracking QA log template
+Purpose: Record controlled tests and reconcile form, contact, campaign, and analytics evidence without copying personal details.
+
+Create a restricted-access sheet with these columns, in order: Test ID | Time and time zone | Action | Expected | Form accepted | Contact records | Analytics events | Campaign labels | Personal data check | Decision or fix | Retest. Plan separate rows for: one tagged-link submission; refresh after success without resubmission; intentional repeat with the same owned address; submission with a second owned address; source, medium, and campaign comparison; and inspection of URLs and analytics values for personal data. Before each action, fill in Test ID, Action, and Expected. Afterward, enter only observed counts and findings. For every row, identify the controlled session as test traffic. Use Pass only when the relevant evidence matches the expectation, Investigate for a specified discrepancy, and Pending when evidence is not yet available. Preserve repeat-test rows, record the responsible fix and retest result, and keep addresses inside the form and contact systems rather than in this sheet.
+
+Verified course plan date: 2026-10-31

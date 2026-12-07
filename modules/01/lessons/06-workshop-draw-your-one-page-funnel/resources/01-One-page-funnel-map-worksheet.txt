@@ -1,0 +1,25 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 6: Workshop: Draw Your One-Page Funnel
+Resource: One-page funnel map worksheet
+Purpose: A filled example that can be copied into a spreadsheet and replaced with the student's single project. All quantities are explicitly illustrative guesses.
+
+Copy the tab-separated cells below into A1 of a blank spreadsheet. Replace the example audience, offer, actions, assets, and guesses with your own project. Keep one shared planning window and one first validation question.
+
+Audience	Independent fitness-studio owners seeking more website inquiries
+Offer	Fitness-studio website inquiry checklist
+Primary CTA	Get the checklist
+Qualification action	Request a fit-assessment call
+First validation question	Do studio owners see website inquiries as important enough to want this checklist?
+Window	Illustrative 14-day planning window
+
+Step	Purpose and visitor action	Owner and required asset	Measurable outcome	Planning assumption
+Entry link	Help relevant owner arrive; click link	You | entry link	Link clicks	Guess: 100
+Landing page	Explain checklist; read page	You | landing page	Page visits	Guess: 80
+Checklist request	Request checklist; submit form	You | page form	Accepted requests	Guess: 8
+Checklist access	Use promised asset; open checklist	You | checklist and access route	Checklist accesses	Guess: 7
+Call invitation	Judge fit; request assessment call	You | call invitation	Call requests	Guess: 2
+Fit-assessment call	Check service fit; attend call	You | call process	Qualified completed calls	Guess: 1
+Paid service	Decide on website service; purchase	You | paid-service offer	Customers	Guess: 0–1
+
+Completion check: One audience, one offer, one primary page action, one downstream qualification action, seven connected steps, an owner and required asset for each step, one countable outcome per step, guesses visibly separated from outcomes, and one question to investigate first.
+
+Verified course plan date: 2026-10-31

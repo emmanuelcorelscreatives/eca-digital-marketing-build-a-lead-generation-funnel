@@ -1,0 +1,191 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 27: Choose One Intent Cluster
+Resource: Intent Cluster Selection Worksheet
+Purpose: Group related search questions, compare coherent candidate clusters, and document one selected cluster based on audience, offer, funnel goal, specificity, and answerability.
+
+INTENT CLUSTER SELECTION WORKSHEET
+
+1. PROJECT FIT
+
+Audience and situation:
+____________________________________________________________
+
+Lead offer:
+____________________________________________________________
+
+Primary funnel goal:
+____________________________________________________________
+
+Downstream qualification action:
+____________________________________________________________
+
+Available expertise, examples, processes, and evidence:
+____________________________________________________________
+____________________________________________________________
+
+2. QUESTION INVENTORY
+
+For each collected question, identify the task the reader is trying to complete. Questions do not need identical wording to share a task. Leave a question unassigned if it does not genuinely fit a coherent group.
+
+| Search question | Observed intent | Reader task | Candidate cluster |
+|---|---|---|---|
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+| | | | |
+
+Coherence test for each proposed group:
+Complete the sentence, “A reader asking this question is trying to…”
+If the answers point toward different outcomes, split the group or leave the unrelated question unassigned.
+
+3. CANDIDATE CLUSTERS
+
+Name each candidate as a specific reader task. Avoid category names such as “marketing,” “websites,” or “business tips.”
+
+Candidate A task:
+____________________________________________________________
+
+Included questions:
+____________________________________________________________
+____________________________________________________________
+
+Candidate B task:
+____________________________________________________________
+
+Included questions:
+____________________________________________________________
+____________________________________________________________
+
+Candidate C task:
+____________________________________________________________
+
+Included questions:
+____________________________________________________________
+____________________________________________________________
+
+4. SCORING SCALE
+
+0 = Weak, unrelated, or unsupported
+1 = Partial or indirect fit
+2 = Strong and directly supported fit
+
+The score is a decision aid. Record a reason for every score.
+
+| Candidate | Audience relevance | Task specificity | Offer connection | Funnel-goal connection | Answerability | Total | Decision notes |
+|---|---:|---:|---:|---:|---:|---:|---|
+| A | | | | | | | |
+| B | | | | | | | |
+| C | | | | | | | |
+
+Spreadsheet total formula for the first candidate row:
+=SUM(C2:G2)
+
+AUDIENCE RELEVANCE
+Does this task directly match the defined audience, trigger, constraints, and desired outcome?
+
+TASK SPECIFICITY
+Could one useful content asset answer the included questions without changing its main purpose?
+
+OFFER CONNECTION
+Would the lead offer feel like a useful continuation of this task rather than an unrelated promotion?
+
+FUNNEL-GOAL CONNECTION
+Could this task attract people who might reasonably take the downstream qualification action?
+
+ANSWERABILITY
+Can the business answer this task well with available expertise, examples, processes, and credible evidence?
+
+5. TIE-BREAKERS
+
+If two candidates finish close together, ask these questions in order:
+
+1. Which cluster most directly matches the audience trigger?
+2. Which cluster connects most naturally to the lead offer?
+3. Which cluster can be answered best with available expertise and evidence?
+
+Do not combine unrelated tasks merely to avoid making a choice.
+
+6. FINAL SELECTION RECORD
+
+Selected cluster:
+____________________________________________________________
+
+Shared reader task:
+____________________________________________________________
+____________________________________________________________
+
+Included questions:
+____________________________________________________________
+____________________________________________________________
+____________________________________________________________
+
+Why this cluster is relevant to the audience:
+____________________________________________________________
+____________________________________________________________
+
+How it connects to the lead offer:
+____________________________________________________________
+____________________________________________________________
+
+How it supports the funnel goal:
+____________________________________________________________
+____________________________________________________________
+
+Available expertise and evidence:
+____________________________________________________________
+____________________________________________________________
+
+Adjacent questions deliberately excluded:
+____________________________________________________________
+____________________________________________________________
+
+Why those questions were excluded:
+____________________________________________________________
+____________________________________________________________
+
+FINAL CHECK
+
+[ ] The cluster represents one reader task.
+[ ] Every included question supports that task.
+[ ] The audience relevance is documented.
+[ ] The lead-offer connection is documented.
+[ ] The funnel-goal connection is documented.
+[ ] The topic can be answered with available expertise and evidence.
+[ ] Unrelated questions have been excluded rather than forced into the cluster.
+[ ] Only one cluster has been selected as the content target.
+
+WORKED EXAMPLE
+
+Selected cluster: Diagnose and improve fitness-studio website lead conversion.
+
+Shared reader task: Identify why an existing website produces too few inquiries and determine the most relevant improvements.
+
+Included questions:
+- Why is my gym website not generating leads?
+- How can I improve gym website conversion?
+- What is the best call to action for a gym website?
+- What should a gym contact form ask?
+- Where should a free-trial button go on a gym website?
+
+Audience relevance: Directly matches independent fitness-studio owners whose websites receive visits but produce too few inquiries.
+
+Offer connection: The fitness-studio website checklist helps the reader inspect the same conversion problem.
+
+Funnel-goal connection: The topic can attract owners whose problem may be suitable for evaluation through a fit-assessment call.
+
+Excluded adjacent questions:
+- How much does a gym website cost?
+- What is the best website builder for a fitness studio?
+- What are effective fitness-studio search visibility tactics?
+- What should a gym post on social media?
+
+Reason for exclusion: These questions concern purchasing, platform selection, traffic acquisition, or social distribution rather than diagnosing website conversion.
+
+Verified course plan date: 2026-10-31

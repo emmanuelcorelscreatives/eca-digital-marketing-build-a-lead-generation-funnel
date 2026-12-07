@@ -1,0 +1,11 @@
+Variant	Sessions	Leads	Lead rate	Media cost	Cost per lead	Qualified leads	Customers	Check	Value
+A	200	10	=IF(AND(ISNUMBER(B2),ISNUMBER(C2),B2>0,C2>=0),C2/B2,"")		=IF(AND(ISNUMBER(E2),E2>=0,ISNUMBER(C2),C2>0),E2/C2,"")			Absolute lift (pp)	=IF(AND(ISNUMBER(D2),ISNUMBER(D3)),100*(D3-D2),"")
+B	200	14	=IF(AND(ISNUMBER(B3),ISNUMBER(C3),B3>0,C3>=0),C3/B3,"")		=IF(AND(ISNUMBER(E3),E3>=0,ISNUMBER(C3),C3>0),E3/C3,"")			Relative lift	=IF(AND(ISNUMBER(D2),ISNUMBER(D3),D2>0),(D3-D2)/D2,"")
+								Review end
+								Assignment unit
+								Source mix comparable?
+								Qualification rule
+								Follow-up window
+								Approx. 95% lower (pp)	=IF(AND(J11="Confirmed",ISNUMBER(D2),ISNUMBER(D3),B2=INT(B2),B3=INT(B3),C2=INT(C2),C3=INT(C3),MIN(C2,C3,B2-C2,B3-C3)>=10),100*((D3-D2)-1.96*SQRT(D2*(1-D2)/B2+D3*(1-D3)/B3)),"")
+								Approx. 95% upper (pp)	=IF(AND(J11="Confirmed",ISNUMBER(D2),ISNUMBER(D3),B2=INT(B2),B3=INT(B3),C2=INT(C2),C3=INT(C3),MIN(C2,C3,B2-C2,B3-C3)>=10),100*((D3-D2)+1.96*SQRT(D2*(1-D2)/B2+D3*(1-D3)/B3)),"")
+								Independent binary units verified?	Not verified

@@ -1,0 +1,30 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 50: Set Up Tagged Links and Conversion Tracking
+Resource: Tagged-link and accepted-lead setup sheet
+Purpose: Keep campaign labels and the success-event configuration together for the student's own working page.
+
+Landing-page address: __________
+Campaign source (who sends the visitor): __________
+Campaign medium (how the link is shared): __________
+Campaign name (one stable name for this pilot): __________
+Completed tagged link: __________
+Placement using this link: __________
+
+Example values: source = studio_partner; medium = email; campaign = studio_checklist_pilot. Illustrative link format only: https://example.com/studio-checklist?utm_source=studio_partner&utm_medium=email&utm_campaign=studio_checklist_pilot. Replace the example.com address with the working landing-page address before use.
+
+Accepted-success signal supplied by the form: __________
+Where that signal is emitted after acceptance: __________
+Tag Manager Custom Event trigger name: Accepted lead submission
+Trigger event name: lead_submission_accepted
+Analytics event tag name: generate_lead
+Measurement ID of the landing page's web stream: __________
+
+Illustrative function for a site integration that calls it only from the form's accepted-success action:
+function onAcceptedLeadSubmission() {
+  window.dataLayer = window.dataLayer || [];
+  window.dataLayer.push({ event: 'lead_submission_accepted' });
+}
+Defining this function does not connect it to a form. Do not call it on page load, button click, or validation error.
+
+Check before publishing: the tagged link opens the intended page with all three parameters; an invalid attempt does not fire the lead tag; an accepted test submission produces the success signal; Tag Assistant shows the event tag firing from that signal; DebugView receives generate_lead; generate_lead is marked as a key event; the tested Tag Manager version is published.
+
+Verified course plan date: 2026-10-31

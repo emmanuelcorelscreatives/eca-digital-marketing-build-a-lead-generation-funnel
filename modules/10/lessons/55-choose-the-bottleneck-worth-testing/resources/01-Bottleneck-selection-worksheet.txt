@@ -1,0 +1,36 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 55: Choose the Bottleneck Worth Testing
+Resource: Bottleneck selection worksheet
+Purpose: Help the learner select one improvement area using funnel counts, observed behavior, lead quality, and practical effort.
+
+WORKSHEET — copy these fields into your existing scorecard or a separate sheet.
+
+Acquisition period: ______
+Equal contact-review window or cutoff: ______
+Qualification rule already in use: ______
+Landing-page visits: ______
+Accepted submissions: ______
+Reviewed leads: ______
+Qualified among reviewed: ______
+Not fit among reviewed: ______
+Awaiting review: ______
+Check: qualified + not fit = reviewed; reviewed + awaiting review = accepted submissions.
+
+For each source, record: source name | visits | accepted submissions | reviewed leads | qualified | not fit | awaiting review | repeated reason for not fit. Check that source totals agree with the overall figures. Compare qualified shares using reviewed leads as the denominator; keep pending leads separate.
+
+Record observations without identifying contacts: page or form behavior ______; questions about offer fit ______; reasons contacts fail the qualification rule ______; follow-up outcomes ______. Mark each as a count, an observed incident, or an interpretation.
+
+Compare four candidates:
+Area | Potential value for qualified opportunities (low/medium/high, with reason) | Evidence (observation and its scope) | Effort (low/medium/high, with reason)
+Offer relevance | ______ | ______ | ______
+Page friction | ______ | ______ | ______
+Traffic quality | ______ | ______ | ______
+Follow-up | ______ | ______ | ______
+
+Selected area: ______
+Evidence-based reason, including source and denominator where available: ______
+Strongest competing observation: ______
+Evidence that would change this choice: ______
+
+Illustrative practice check: 400 visits; 24 accepted; 18 reviewed; 6 qualified; 12 not fit; 6 pending. Paid placement: 240 visits, 16 accepted, 12 reviewed, 2 qualified, 10 not fit, 4 pending. Search-led content: 160 visits, 8 accepted, 6 reviewed, 4 qualified, 2 not fit, 2 pending. Eight of the ten non-fit paid leads are solo trainers without studios. Based on these practice inputs, traffic quality has the strongest initial case; these counts do not predict the outcome of a change.
+
+Verified course plan date: 2026-10-31

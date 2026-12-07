@@ -1,0 +1,97 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 2: Follow a Lead from First Click to Customer
+Resource: Seven-Stage Lead Journey Map
+Purpose: Map an example or real prospect journey and assign the correct status after each observable stage.
+
+SEVEN-STAGE LEAD JOURNEY MAP
+
+COMPLETED EXAMPLE
+
+1. Traffic source
+Person's action: Clicks a relevant post offering a desk mobility checklist.
+Observable evidence: Source click.
+Status after stage: Prospect; not yet a lead.
+
+2. Landing-page visit
+Person's action: Reads the checklist landing page.
+Observable evidence: Landing-page visit.
+Status after stage: Visitor; not yet a lead.
+
+3. Form submission
+Person's action: Submits a name and email address for the checklist.
+Observable evidence: Accepted submission and contact record.
+Status after stage: Lead.
+
+4. Permission choice
+Person's action: Chooses whether to receive optional marketing messages.
+Observable evidence: Permission status recorded.
+Status after stage: Lead; marketing subscriber only if opted in.
+
+5. Follow-up
+Person's action: Receives and uses the promised checklist.
+Observable evidence: Delivery, relevant click, or reply.
+Status after stage: Lead.
+
+6. Qualified conversation
+Person's action: Completes a conversation and meets the qualification rule.
+Observable evidence: Recorded qualification outcome.
+Status after stage: Qualified lead; not yet a customer.
+
+7. Sale
+Person's action: Accepts the service and completes the purchase.
+Observable evidence: Completed purchase record.
+Status after stage: Customer.
+
+BLANK MAPPING WORKSHEET
+
+1. Traffic source
+Person's action: ______________________________________________
+Observable evidence: __________________________________________
+Status after stage: Prospect; not yet a lead.
+
+2. Landing-page visit
+Person's action: ______________________________________________
+Observable evidence: __________________________________________
+Status after stage: Visitor; not yet a lead.
+
+3. Form submission
+Person's action: ______________________________________________
+Observable evidence: __________________________________________
+Status after stage: Lead, if the submission is accepted.
+
+4. Permission choice
+Person's action: ______________________________________________
+Observable evidence: __________________________________________
+Status after stage: Lead; subscriber status depends on the recorded choice.
+
+5. Follow-up
+Person's action: ______________________________________________
+Observable evidence: __________________________________________
+Status after stage: Lead.
+
+6. Qualified conversation
+Person's action: ______________________________________________
+Observable evidence: __________________________________________
+Status after stage: Qualified lead only if the qualification rule is met.
+
+7. Sale
+Person's action: ______________________________________________
+Observable evidence: __________________________________________
+Status after stage: Customer only after a completed purchase.
+
+STATUS CHECK
+
+Anonymous click or page visit: Prospect or visitor, not a lead.
+Accepted form submission: Lead.
+Optional marketing opt-in: Marketing subscriber as well as lead.
+Qualification rule met: Qualified lead.
+Completed purchase: Customer.
+
+FINAL REVIEW
+
+Can every stage be tied to an observable action or record? __________
+Does the map avoid calling anonymous visitors leads? __________
+Is permission status separate from lead status? __________
+Does qualification require more than merely booking a conversation? __________
+Does customer status begin only after a completed purchase? __________
+
+Verified course plan date: 2026-10-31

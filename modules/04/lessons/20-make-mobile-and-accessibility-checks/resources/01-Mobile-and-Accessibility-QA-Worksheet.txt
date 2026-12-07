@@ -1,0 +1,74 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 20: Make Mobile and Accessibility Checks
+Resource: Mobile and Accessibility QA Worksheet
+Purpose: Document each page-level check, the evidence found, the correction made and the final retest result.
+
+MOBILE AND ACCESSIBILITY QA WORKSHEET
+
+Page or test URL:
+Page version:
+Test date:
+Tested by:
+
+Use Pass or Issue for each result. Describe what actually happened rather than writing vague notes such as looks fine.
+
+COLUMNS
+Check | Method or width | Result | Evidence | Fix | Retest
+
+1. NARROW-SCREEN LAYOUT
+Method: Test at 320 pixels and 375 pixels in portrait. Rotate once to landscape. Repeat on at least one phone you control.
+Pass when: Text wraps inside the viewport; no ordinary page content requires sideways scrolling; images, buttons and fields fit; sections do not overlap; content remains in a sensible order; the form can be completed.
+Result:
+Evidence:
+Fix:
+Retest:
+
+2. HEADING STRUCTURE
+Method: Open Chrome DevTools > Elements > Accessibility > Show accessibility tree.
+Pass when: The page topic has a clear level-one heading; major sections use logical level-two headings; heading levels are not chosen only for visual size; every heading describes the section that follows.
+Result:
+Evidence:
+Fix:
+Retest:
+
+3. FORM LABELS
+Method: Inspect every field, checkbox and button in the Accessibility pane. Review the visible page at the same time.
+Pass when: Every control has a meaningful accessible name and role; fields and checkboxes have visible descriptive labels; placeholder text is not the only label; the button text describes its action.
+Result:
+Evidence:
+Fix:
+Retest:
+
+4. CONTRAST
+Method: Run Chrome DevTools > Lighthouse > Accessibility > Desktop > Analyze page load. Review essential text and controls manually after the report.
+Pass when: Regular text reaches at least 4.5:1; large text reaches at least 3:1; essential control boundaries and custom focus indicators reach at least 3:1 against adjacent colors; information is not communicated by color alone.
+Result:
+Evidence:
+Fix:
+Retest:
+
+5. KEYBOARD NAVIGATION
+Method: Reload the page. Use Tab to move forward, Shift+Tab to move backward, Enter to activate links and buttons, and Space to toggle checkboxes. Repeat at desktop and narrow-screen widths.
+Pass when: Every interactive control is reachable; the order is logical; focus is always visible; no control traps focus; focused elements are not hidden by sticky content; links, buttons and checkboxes work from the keyboard.
+Result:
+Evidence:
+Fix:
+Retest:
+
+6. READABLE ERRORS
+Method: Submit with required fields empty. Enter a malformed email address and submit again. Perform both tests with the keyboard at 320 pixels.
+Pass when: Each error identifies the affected field and explains the problem in text; color is not the only error indicator; focus moves to or clearly identifies the first error; messages remain visible and readable; the correction instruction is specific.
+Result:
+Evidence:
+Fix:
+Retest:
+
+FINAL RETEST
+Repeat the narrow-screen scroll, heading and label review, Lighthouse scan, complete keyboard journey and both error tests after all corrections.
+
+Unresolved issues:
+Owner:
+Target correction date:
+Final page version:
+Final result: Pass / Issue
+
+Verified course plan date: 2026-10-31

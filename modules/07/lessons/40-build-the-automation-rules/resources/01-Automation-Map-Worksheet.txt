@@ -1,0 +1,82 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 40: Build the Automation Rules
+Resource: Automation Map Worksheet
+Purpose: Provides a reusable blank structure, the completed worked example, and a final logic check for mapping an email follow-up automation.
+
+AUTOMATION MAP WORKSHEET
+
+PROJECT DEFINITION
+Project or offer: ______________________________
+Contact source: _______________________________
+Permission status required for entry: _______________________________
+Conversion goal: ______________________________
+Field or event that records the goal: _______________________________
+Automatic re-entry allowed? Yes / No
+
+BLANK AUTOMATION MAP
+
+Step | Rule type | Condition or action | Delay | Add | Remove | Continue when | Exit when
+1 | Trigger |  |  |  |  |  | 
+2 | Entry gate |  |  |  |  |  | 
+3 | Message placeholder | Email 1 |  |  |  |  | 
+4 | Delay | Wait |  |  |  |  | 
+5 | Safety gate |  |  |  |  |  | 
+6 | Message placeholder | Email 2 |  |  |  |  | 
+7 | Delay | Wait |  |  |  |  | 
+8 | Safety gate |  |  |  |  |  | 
+9 | Message placeholder | Email 3 |  |  |  |  | 
+10 | Delay | Wait |  |  |  |  | 
+11 | Safety gate |  |  |  |  |  | 
+12 | Message placeholder | Email 4 |  |  |  |  | 
+13 | Complete |  |  |  |  |  | 
+
+ALWAYS-ON EXITS
+
+Exit event | Immediate action
+Unsubscribe status changes to true | 
+Conversion-goal event occurs | 
+
+WORKED EXAMPLE
+
+Project: Studio Fit Checklist
+Contact source: studio-checklist
+Permission status required: confirmed
+Conversion goal: Fit assessment booked
+Goal field: assessment_booked_at
+Automatic re-entry: No
+
+Step | Rule type | Condition or action | Delay | Add | Remove | Continue when | Exit when
+1 | Trigger | permission_status changes to confirmed | 0 days |  |  | Entry gate passes | Entry gate fails
+2 | Entry gate | submission_status = accepted AND source = studio-checklist AND permission_status = confirmed AND unsubscribed = false AND assessment_booked_at is blank AND active and completed sequence tags are absent | 0 days | seq-studio-followup-active |  | All conditions are true | Any condition is false
+3 | Message placeholder | Email 1 | 0 days |  |  | Continue | 
+4 | Delay | Wait | 2 days |  |  | Continue | 
+5 | Safety gate | unsubscribed = false AND assessment_booked_at is blank | 0 days |  |  | Both conditions are true | Unsubscribed or booked
+6 | Message placeholder | Email 2 | Day 2 |  |  | Continue | 
+7 | Delay | Wait | 2 days |  |  | Continue | 
+8 | Safety gate | unsubscribed = false AND assessment_booked_at is blank | 0 days |  |  | Both conditions are true | Unsubscribed or booked
+9 | Message placeholder | Email 3 | Day 4 |  |  | Continue | 
+10 | Delay | Wait | 3 days |  |  | Continue | 
+11 | Safety gate | unsubscribed = false AND assessment_booked_at is blank | 0 days |  |  | Both conditions are true | Unsubscribed or booked
+12 | Message placeholder | Email 4 | Day 7 |  |  | Continue | 
+13 | Complete | Sequence finished without unsubscribe or booking | 0 days | seq-studio-followup-complete | seq-studio-followup-active | End | 
+
+Always-on exit | Immediate action
+unsubscribed changes to true | Stop sequence; remove seq-studio-followup-active; do not add completion tag
+assessment_booked_at becomes populated | Stop sequence; remove seq-studio-followup-active; add goal-fit-assessment-booked
+
+FINAL LOGIC CHECK
+[ ] The trigger is one specific, detectable event.
+[ ] Accepted submission and confirmed marketing status are treated separately.
+[ ] Every entry condition must pass before the first message.
+[ ] Unconfirmed contacts cannot enter when confirmation is required.
+[ ] Unsubscribed contacts cannot enter or continue.
+[ ] The active tag is added at successful entry.
+[ ] Every later message has a delay before it.
+[ ] A status gate appears after each delay and before the following message.
+[ ] Unsubscribe is an immediate always-on exit.
+[ ] The conversion goal is a specific field change or recorded event.
+[ ] Reaching the conversion goal stops prospect follow-up immediately.
+[ ] Active, completed, converted, and unsubscribed contacts have distinct outcomes.
+[ ] The active tag is removed on completion or early exit.
+[ ] The entry rules state whether completed contacts may enter again.
+
+Verified course plan date: 2026-10-31

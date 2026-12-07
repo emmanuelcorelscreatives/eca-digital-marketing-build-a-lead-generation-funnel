@@ -1,0 +1,70 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 52: Build the Weekly Scorecard
+Resource: Weekly Funnel Scorecard Worksheet
+Purpose: Provides paste-ready cohort data, visible formulas, metric definitions, and a weekly alignment checklist for reproducing the demonstrated scorecard.
+
+WEEKLY FUNNEL SCORECARD WORKSHEET
+
+1. Create a spreadsheet named: Weekly Funnel Scorecard
+2. Rename the first sheet: Scorecard
+3. Paste the following tab-separated block into cell A1:
+
+Cohort Start	Cohort End	Visits	Accepted Leads	Confirmed by Day 7	Qualified by Day 14	Customers by Day 30	Visit-to-Lead Rate	Confirmation Rate	Lead-to-Qualified Rate	Qualified-to-Customer Rate
+8/31/2026	9/6/2026	800	80	56	20	5	=IF(AND(ISNUMBER(D2),ISNUMBER(C2),C2>0),D2/C2,"")	=IF(AND(ISNUMBER(E2),ISNUMBER(D2),D2>0),E2/D2,"")	=IF(AND(ISNUMBER(F2),ISNUMBER(D2),D2>0),F2/D2,"")	=IF(AND(ISNUMBER(G2),ISNUMBER(F2),F2>0),G2/F2,"")
+9/7/2026	9/13/2026	1000	90	63	27	6	=IF(AND(ISNUMBER(D3),ISNUMBER(C3),C3>0),D3/C3,"")	=IF(AND(ISNUMBER(E3),ISNUMBER(D3),D3>0),E3/D3,"")	=IF(AND(ISNUMBER(F3),ISNUMBER(D3),D3>0),F3/D3,"")	=IF(AND(ISNUMBER(G3),ISNUMBER(F3),F3>0),G3/F3,"")
+9/14/2026	9/20/2026	900	108	81	24	8	=IF(AND(ISNUMBER(D4),ISNUMBER(C4),C4>0),D4/C4,"")	=IF(AND(ISNUMBER(E4),ISNUMBER(D4),D4>0),E4/D4,"")	=IF(AND(ISNUMBER(F4),ISNUMBER(D4),D4>0),F4/D4,"")	=IF(AND(ISNUMBER(G4),ISNUMBER(F4),F4>0),G4/F4,"")
+Combined		=IF(COUNT(C2:C4)=3,SUM(C2:C4),"")	=IF(COUNT(D2:D4)=3,SUM(D2:D4),"")	=IF(COUNT(E2:E4)=3,SUM(E2:E4),"")	=IF(COUNT(F2:F4)=3,SUM(F2:F4),"")	=IF(COUNT(G2:G4)=3,SUM(G2:G4),"")	=IF(AND(COUNT(D2:D4)=3,COUNT(C2:C4)=3,SUM(C2:C4)>0),SUM(D2:D4)/SUM(C2:C4),"")	=IF(AND(COUNT(E2:E4)=3,COUNT(D2:D4)=3,SUM(D2:D4)>0),SUM(E2:E4)/SUM(D2:D4),"")	=IF(AND(COUNT(F2:F4)=3,COUNT(D2:D4)=3,SUM(D2:D4)>0),SUM(F2:F4)/SUM(D2:D4),"")	=IF(AND(COUNT(G2:G4)=3,COUNT(F2:F4)=3,SUM(F2:F4)>0),SUM(G2:G4)/SUM(F2:F4),"")
+
+Format H2:K5 as percentages with one decimal place.
+
+EXPECTED RESULTS
+
+Cohort 8/31/2026–9/6/2026: 10.0% visit-to-lead; 70.0% confirmation; 25.0% lead-to-qualified; 25.0% qualified-to-customer.
+Cohort 9/7/2026–9/13/2026: 9.0%; 70.0%; 30.0%; 22.2%.
+Cohort 9/14/2026–9/20/2026: 12.0%; 75.0%; 22.2%; 33.3%.
+Combined: 10.3%; 71.9%; 25.5%; 26.8%.
+
+METRIC DEFINITIONS
+
+Visit-to-lead
+Numerator: Accepted leads.
+Denominator: Visits from the same acquisition week.
+Cohort rule: Visits and accepted submissions must use the same acquisition period and the established visit definition.
+Follow-up window: Through the end of the acquisition week.
+Formula pattern: Accepted Leads / Visits.
+
+Confirmation
+Numerator: Confirmed subscribers from the original lead cohort.
+Denominator: Accepted leads in that cohort.
+Cohort rule: Trace each confirmation to its accepted submission.
+Follow-up window: Seven days from submission.
+Formula pattern: Confirmed Subscribers / Accepted Leads.
+
+Lead-to-qualified
+Numerator: Accepted leads that meet the qualification rule.
+Denominator: Accepted leads in the same cohort.
+Cohort rule: Trace each qualification outcome to its accepted submission.
+Follow-up window: Fourteen days from submission.
+Formula pattern: Qualified Leads / Accepted Leads.
+
+Qualified-to-customer
+Numerator: Qualified leads from the cohort that become customers.
+Denominator: Qualified leads from the same original lead cohort.
+Cohort rule: Do not mix customers closed during a calendar week with leads qualified during that calendar week.
+Follow-up window: Thirty days from lead acceptance.
+Formula pattern: Customers / Qualified Leads.
+
+WEEKLY ALIGNMENT CHECKLIST
+
+[ ] Every count uses the event definition in the tracking specification.
+[ ] Accepted leads are deduplicated according to the established source of truth.
+[ ] Confirmed, qualified, and customer records trace to the correct original cohort.
+[ ] Each cohort has completed the follow-up window required by the displayed metric.
+[ ] Incomplete downstream cells are blank rather than entered as zero.
+[ ] Combined rates divide summed numerators by summed denominators.
+[ ] Combined rates do not use an unweighted average of weekly percentages.
+[ ] The scorecard records a fixed as-of date.
+[ ] Test records and excluded traffic remain outside the production counts.
+[ ] No unnecessary personal data appears in the scorecard.
+
+Verified course plan date: 2026-10-31
+Accuracy correction: An unknown/incomplete count stays genuinely blank. Rate and combined-count formulas now distinguish blank from observed zero and withhold a combined result when any contributing count is missing. Numeric presence does not prove cohort maturity: record an as-of date and verify every follow-up window first.

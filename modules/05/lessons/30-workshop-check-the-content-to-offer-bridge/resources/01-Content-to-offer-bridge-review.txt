@@ -1,0 +1,30 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 30: Workshop: Check the Content-to-Offer Bridge
+Resource: Content-to-offer bridge review
+Purpose: Compare the article, landing page, and lead asset; record each mismatch and its completed revision.
+
+Copy this worksheet for one content-to-offer journey.
+
+Reader’s starting question: __________
+Intended audience and situation: __________
+Article title: __________
+Landing-page headline: __________
+Lead asset name: __________
+
+1. Does the article answer the starting question without requiring the lead asset? What can the reader do after reading? __________
+2. Audience: Copy the relevant words from the article, landing page, and asset. Are they describing the same person and situation? __________
+3. Problem: What specific task or difficulty does each piece address? Where does that meaning shift? __________
+4. Promise: What does the article invitation say the person will get? What does the landing page say? What does the asset actually contain? __________
+5. Next action: Copy the article invitation and landing-page button text. Do they point to the same asset? __________
+6. Mismatch and completed revision log: For each mismatch, record its location, original wording, revised wording, and whether a final read confirms the repair. Add rows until every identified mismatch has a completed revision.
+7. Final read: Starting at the article, follow the invitation to the landing page and inspect the asset. Can you describe the same audience, problem, and offer throughout? __________
+
+Worked example:
+Starting question: How do I make my class schedule easier to find on mobile?
+Article answer: Check whether a Class schedule link is easy to spot on a phone; tap through to read days and times; follow the trial booking route.
+Audience mismatch: Landing headline addressed personal trainers. Revised to address fitness studio owners.
+Problem mismatch: Landing copy promised to fix all marketing and booking problems. Revised to focus on checking class-schedule and trial-detail visibility on a phone.
+Promise mismatch: Article ending offered a complete growth playbook, but the asset was a homepage checklist. Revised the ending to name the checklist and its relevant checks.
+Next-action mismatch: Landing button said “Download now.” Revised to “Get the checklist.”
+Final read: Article, landing page, and asset address fitness studio owners; the article answers the schedule question; the checklist extends the homepage check.
+
+Verified course plan date: 2026-10-31

@@ -1,0 +1,76 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 35: Set Limits and a Campaign Calendar
+Resource: Pilot Control Calendar Worksheet
+Purpose: A copy-ready operating calendar for documenting pilot dates, daily limits, review points, stop conditions, and separate cash and labor costs.
+
+Use this worksheet in Google Sheets, Excel, or LibreOffice Calc.
+
+SETUP
+Pilot name: ______________________________
+Pilot start: ______________________________
+Pilot end: ________________________________
+Planning labor rate: $________ per hour
+Setup effort: ________ hours
+
+CALENDAR
+Date	Status	Media cap	Effort cap (hours)	Review point
+________	Active / Paused	$________	________	________________
+________	Active / Paused	$________	________	________________
+________	Active / Paused	$________	________	________________
+________	Active / Paused	$________	________	________________
+________	Active / Paused	$________	________	________________
+________	Active / Paused	$________	________	________________
+________	Active / Paused	$________	________	________________
+
+REVIEW POINTS
+Review date	What will be inspected?	Permitted decision
+________	Delivery, spending pace, link and form	Continue, adjust within limits, or pause
+________	Audience fit, message match, effort used	Continue, adjust within limits, or pause
+________	Final totals and observed outcomes	Close pilot and record next action
+
+STOP CONDITIONS
+Observable trigger	Required action
+Tagged link, page, form, or delivery path fails	Pause distribution immediately
+Total cash spending reaches $________	Stop paid distribution
+Daily spending exceeds $________ without approval	Pause paid distribution and inspect the cause
+Effort exceeds ________ hours on ________ active days	Pause and simplify the operating task
+________ consecutive inquiries fall outside the defined audience	Pause targeting and message review
+Other: ______________________________________	______________________________________
+
+COST SEPARATION
+Maximum direct media spend: $________________
+Other direct cash cost: $_____________________
+Direct cash budget: $________________________
+Maximum operating effort: __________ hours
+Setup effort: __________ hours
+Total planned labor: __________ hours
+Planning labor rate: $________ per hour
+Planned labor cost: $________________________
+Optional combined planning total: $__________
+
+GOOGLE SHEETS FORMULA EXAMPLE
+If media caps are in cells C7:C18:
+=SUM(C7:C18)
+
+If effort caps are in cells D7:D18:
+=SUM(D7:D18)
+
+If maximum operating effort is in D22, setup effort is in D23, and the labor rate is in B3:
+=(D22+D23)*$B$3
+
+If maximum media spend is in C21 and other direct cash cost is in C25:
+=C21+C25
+
+If direct cash budget is in C26 and labor cost is in D24:
+=C26+D24
+
+FINAL CHECK
+[ ] Exact start and end dates are recorded.
+[ ] Every calendar date has an Active or Paused status.
+[ ] Every active day has a spend cap, effort cap, or both.
+[ ] Every review point has a date and inspection purpose.
+[ ] Every stop condition has an observable trigger and definite action.
+[ ] Direct cash and labor cost are separately labeled.
+[ ] The limits are treated as maximums, not spending or effort targets.
+[ ] Any extension will require separately approved dates and limits.
+
+Verified course plan date: 2026-10-31

@@ -1,0 +1,49 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 21: Connect the Form to the Contact List
+Resource: Form-to-contact connection worksheet
+Purpose: Record field mapping, source labeling, and separate submission and marketing-permission checks.
+
+FORM AND PAGE
+Contact tool: ____________________
+Form name: ____________________
+Private page location: ____________________
+Approved primary action: ____________________
+
+FIELD MAP
+Visible form label | Required? | Destination contact property | Test value received correctly?
+Email | Yes | Email | ______
+____________________ | ______ | ____________________ | ______
+____________________ | ______ | ____________________ | ______
+
+SOURCE
+Hidden property: Lead source label
+Value configured for this form: fitness_checklist_page
+Is the field invisible to visitors? ______
+Does the actual submission contain the expected value? ______
+What does this label identify? The form used for this request; not necessarily the visitor's original traffic source.
+
+SEPARATE CHECKS — USE OWNED TEST INBOXES
+Test 1, optional marketing choice left unchecked:
+Submission date and time: ____________________
+Submission entry found? ______
+Associated contact found? ______
+Source value on submission: ____________________
+Marketing choice recorded: ____________________
+Email confirmation status, if available: ____________________
+
+Test 2, optional marketing choice selected:
+Submission date and time: ____________________
+Submission entry found? ______
+Associated contact found? ______
+Source value on submission: ____________________
+Marketing choice recorded: ____________________
+Email confirmation status, if available: ____________________
+
+Interpretation: An accepted submission is not, on its own, confirmed marketing permission. A selected marketing choice and a completed email confirmation are separate observations. Do not mark confirmation as complete without its recorded evidence.
+
+FOLLOW-UP
+Mapping or source issue found: ____________________
+Change made: ____________________
+Retest date: ____________________
+Test contacts excluded from future reporting and sends: ______
+
+Verified course plan date: 2026-10-31

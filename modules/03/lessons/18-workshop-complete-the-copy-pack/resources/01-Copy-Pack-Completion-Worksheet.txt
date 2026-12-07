@@ -1,0 +1,139 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 18: Workshop: Complete the Copy Pack
+Resource: Copy Pack Completion Worksheet
+Purpose: Assemble every piece of funnel copy, identify mismatches, and record the final approved promise.
+
+COPY PACK COMPLETION WORKSHEET
+
+1. PROMISE SPINE
+Complete one settled answer for each row before reviewing individual sections.
+
+Audience:
+Problem or situation:
+Lead asset name:
+Lead asset format:
+Immediate benefit:
+Promised count or scope:
+Required visitor action:
+Required information:
+Access method:
+Delivery expectation:
+Optional marketing choice:
+Qualified next step:
+
+2. COPY PACK ASSEMBLY
+Place the final copy under each heading.
+
+LANDING PAGE
+Headline:
+Supporting statement:
+Benefit 1:
+Benefit 2:
+Benefit 3:
+Asset preview:
+Audience-fit statement:
+Proof or transparent process statement:
+Objection response:
+Primary button:
+
+FORM
+Required field labels:
+Optional field labels:
+Field helper text:
+Optional marketing choice:
+Submission button:
+Privacy or expectation text already approved for this pack:
+
+CONFIRMATION
+Accepted-submission message:
+Immediate next-step instruction:
+Delivery expectation:
+
+THANK-YOU PAGE
+Main heading:
+Asset-access instruction:
+Asset-access button:
+Email-delivery statement:
+Delayed-delivery recovery instruction:
+Qualified next-step invitation:
+Qualified next-step explanation:
+Qualified next-step button:
+
+LEAD ASSET
+Exact title:
+Introduction:
+Usage instructions:
+Numbered sections or checks:
+Completion action:
+Qualified next-step reference, if included:
+
+3. PROMISE-MATCH AUDIT
+Mark each item Pass or Revise.
+
+[ ] The audience is identifiable without verbal explanation.
+[ ] The asset uses one consistent name and format.
+[ ] The headline benefit is delivered inside the asset.
+[ ] Every promised number matches the finished asset.
+[ ] Effort or timing claims are supported or removed.
+[ ] The primary action is consistent across the page, form, and confirmation.
+[ ] Required information is identified and explained.
+[ ] Optional fields are labeled as optional.
+[ ] Asset delivery is separate from optional marketing.
+[ ] The confirmation states that the submission succeeded.
+[ ] The thank-you page provides the promised access method.
+[ ] Delayed delivery has a clear recovery instruction.
+[ ] The sender or business name remains consistent.
+[ ] The qualified next step appears after asset delivery.
+[ ] The qualified next step identifies who it suits.
+[ ] The asset ends with the action promised on the landing page.
+[ ] The mismatch log has no open items.
+
+4. MISMATCH LOG
+For each issue, record all affected locations.
+
+Issue 1
+Location:
+Conflicting copy:
+Chosen source of truth:
+Required revisions:
+Status: Open / Resolved
+
+Issue 2
+Location:
+Conflicting copy:
+Chosen source of truth:
+Required revisions:
+Status: Open / Resolved
+
+Issue 3
+Location:
+Conflicting copy:
+Chosen source of truth:
+Required revisions:
+Status: Open / Resolved
+
+5. SILENT-READER TEST
+Answer using only the visible copy.
+
+Who is this for?
+What will the visitor receive?
+Why is it useful?
+What must the visitor do?
+What information is required?
+Did the submission work?
+How is the asset accessed?
+What happens if delivery is delayed?
+What marketing is optional?
+What is the qualified next step?
+Who is that next step suitable for?
+
+FINAL STATUS
+[ ] Approved for revision
+[ ] Approved for page build
+
+Open mismatch items:
+Final asset name:
+Final primary button:
+Final delivery statement:
+Final qualified next step:
+
+Verified course plan date: 2026-10-31

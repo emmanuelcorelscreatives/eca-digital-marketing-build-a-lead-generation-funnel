@@ -1,0 +1,118 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 5: Set Up the Minimum Workspace
+Resource: Minimum Workspace Readiness Checklist
+Purpose: Record verified tool capabilities, account permissions, owners and blockers before funnel construction begins.
+
+MINIMUM WORKSPACE READINESS CHECKLIST
+
+Project or business: ______________________________
+Review date: ______________________________________
+Primary workspace owner: __________________________
+
+STATUS OPTIONS
+Ready — The capability and required access were directly verified.
+Blocked — A required capability, plan feature or account does not exist.
+Owner needed — The capability exists, but another person must grant access or make changes.
+
+1. PAGE BUILDER OR EXISTING WEBSITE
+Product and website: ______________________________
+Access owner: _____________________________________
+[ ] I can open the correct website administration area.
+[ ] I can create or edit a page.
+[ ] I can save a draft or publish an authorized test page.
+[ ] A form can collect the required fields.
+[ ] A successful submission can display a confirmation message or redirect to a thank-you page.
+Evidence observed: _________________________________
+Status: Ready / Blocked / Owner needed
+Blocker, owner and resolution date: _________________
+
+2. SUITABLE EMAIL TOOL
+Product and plan: __________________________________
+Access owner: ______________________________________
+[ ] Contact records preserve a source or origin.
+[ ] Contact records preserve marketing or permission status.
+[ ] An opt-in date, timestamp or equivalent permission record can be retained.
+[ ] Unsubscribed, unconfirmed and suppressed contacts can be distinguished.
+[ ] The available automation supports an entry trigger.
+[ ] The available automation supports four email actions and the required delays.
+[ ] Converted or unsubscribed contacts can be prevented from receiving later messages.
+[ ] Test emails can be sent to owned inboxes.
+[ ] My account role allows the required work, or a responsible account owner is named.
+Evidence observed: _________________________________
+Status: Ready / Blocked / Owner needed
+Blocker, owner and resolution date: _________________
+
+3. ANALYTICS TOOL
+Product and property: ______________________________
+Property owner or administrator: ___________________
+[ ] The correct website property opens.
+[ ] I can access standard reports.
+[ ] I can access the Realtime report.
+[ ] The website's Data streams area is available.
+[ ] I have the role required for later configuration, or a named person will make those changes.
+My role: ___________________________________________
+Named configuration owner, if different: __________
+Evidence observed: _________________________________
+Status: Ready / Blocked / Owner needed
+Blocker, owner and resolution date: _________________
+
+4. SPREADSHEET
+Product and file name: _____________________________
+[ ] I can create and edit the spreadsheet.
+[ ] I can enter text, dates and formulas.
+[ ] Sharing is set to Restricted unless broader access is intentionally required.
+[ ] Required collaborators have the correct access level.
+Evidence observed: _________________________________
+Status: Ready / Blocked / Owner needed
+Blocker, owner and resolution date: _________________
+
+5. PRIVATE TEST PAGE
+Page name or address: ______________________________
+Access method: Draft / Private account access / Password protected / Other
+[ ] The page is separate from the live customer journey.
+[ ] An unauthorized logged-out visitor cannot see the page content.
+[ ] Authorized testers have a safe method for obtaining access.
+[ ] The test page contains no sensitive personal information.
+Evidence observed: _________________________________
+Status: Ready / Blocked / Owner needed
+Blocker, owner and resolution date: _________________
+
+6. TEST INBOX ONE
+Provider: __________________________________________
+Owned test address: ________________________________
+[ ] I can sign in.
+[ ] I can receive a message.
+[ ] I can send a reply.
+[ ] I can inspect links and message formatting.
+[ ] I can inspect the spam or junk folder.
+Evidence observed: _________________________________
+Status: Ready / Blocked / Owner needed
+Blocker, owner and resolution date: _________________
+
+7. TEST INBOX TWO
+Provider: __________________________________________
+Owned test address: ________________________________
+[ ] This is a separate inbox from test inbox one.
+[ ] I can sign in.
+[ ] I can receive a message.
+[ ] I can send a reply.
+[ ] I can inspect links and message formatting.
+[ ] I can inspect the spam or junk folder.
+Evidence observed: _________________________________
+Status: Ready / Blocked / Owner needed
+Blocker, owner and resolution date: _________________
+
+FINAL READINESS REVIEW
+[ ] Capture capability is verified.
+[ ] Delivery capability is verified.
+[ ] Permission-record capability is verified.
+[ ] Automation capacity is verified.
+[ ] Private testing access is verified.
+[ ] Two owned test inboxes are verified.
+[ ] Measurement access is verified.
+[ ] Every unresolved blocker has a named owner and resolution date.
+
+Overall workspace status: Ready / Blocked
+Next review date, if blocked: _______________________
+Notes: _____________________________________________
+
+Verified course plan date: 2026-10-31

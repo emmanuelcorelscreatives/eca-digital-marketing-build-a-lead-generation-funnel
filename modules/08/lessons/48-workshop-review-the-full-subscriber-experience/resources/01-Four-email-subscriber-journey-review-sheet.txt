@@ -1,0 +1,7 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 48: Workshop: Review the Full Subscriber Experience
+Resource: Four-email subscriber journey review sheet
+Purpose: Record inbox observations, fixes, and retests for the existing four-message journey and its two exit paths.
+
+Make one row per finding. Columns: Message or path | Test contact identifier | Expected experience | Observed experience | Evidence checked | Fix made | Retest result | Resolved? Leave observations and results blank until tested. Use separate owned contacts for (1) the complete four-email run, (2) the conversion exit, and (3) unsubscribe. For each email, review sender, subject, preview, tone, distinct purpose, promise, primary action, destination, narrow-screen readability, and footer. Compare email one with the landing page and asset. Open each link from a received message. For the full run, record the four messages in order. For unsubscribe, use a regular automation email, verify contact status, and check the next message that would have been due; preview test emails cannot validate this link. For conversion, record the existing goal action, the contact's resulting status or group, workflow activity, and whether the next email was suppressed. If a controlled test contact skips a delay, record that acceleration separately from the scheduled timing. Retest each affected path after a fix. Mark Resolved only when the retest passes.
+
+Verified course plan date: 2026-10-31

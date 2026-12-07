@@ -1,0 +1,159 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 15: Structure the Page Around One Decision
+Resource: One-Decision Landing-Page Outline Worksheet
+Purpose: Create and audit a landing-page outline that moves one audience toward one primary conversion action.
+
+ONE-DECISION LANDING-PAGE OUTLINE
+
+PROJECT
+Business or project: ______________________________
+Lead asset: ______________________________________
+Primary audience: _________________________________
+Primary decision: _________________________________
+Primary CTA label: ________________________________
+
+1. PROBLEM AND PROMISE
+Approved headline:
+__________________________________________________
+
+Approved supporting statement:
+__________________________________________________
+__________________________________________________
+
+Primary CTA label:
+__________________________________________________
+
+Check:
+[ ] The headline identifies the relevant problem, audience, or situation.
+[ ] The supporting statement explains the benefit and matches the finished asset.
+[ ] The CTA requests the primary conversion action.
+
+2. BENEFITS
+Write three outcomes the visitor can expect from using the asset.
+
+Benefit 1:
+__________________________________________________
+
+Benefit 2:
+__________________________________________________
+
+Benefit 3:
+__________________________________________________
+
+Check:
+[ ] Each benefit explains useful value rather than merely naming a feature.
+[ ] Every benefit is supported by the finished asset.
+
+3. ASSET PREVIEW
+List the real sections, tools, questions, examples, or steps included in the asset.
+
+Preview item 1: __________________________________
+Preview item 2: __________________________________
+Preview item 3: __________________________________
+Preview item 4: __________________________________
+
+Check:
+[ ] The preview uses names that match the asset.
+[ ] The preview does not promise material that the asset lacks.
+
+4. AUDIENCE FIT
+This asset is for:
+__________________________________________________
+__________________________________________________
+
+Useful scope boundary:
+__________________________________________________
+__________________________________________________
+
+Check:
+[ ] The intended user can recognize themselves.
+[ ] The boundary clarifies what the asset does not provide.
+
+5. PROOF
+Proof element that supports the asset or its process:
+__________________________________________________
+__________________________________________________
+
+What part of the promise does this support?
+__________________________________________________
+
+Check:
+[ ] The proof supports an existing promise rather than adding a new one.
+[ ] The visitor can understand why the proof is relevant.
+
+6. OBJECTIONS
+Objection or question 1:
+__________________________________________________
+Answer:
+__________________________________________________
+
+Objection or question 2:
+__________________________________________________
+Answer:
+__________________________________________________
+
+Objection or question 3:
+__________________________________________________
+Answer:
+__________________________________________________
+
+Check:
+[ ] Each answer uses established information about the offer.
+[ ] No answer adds an unsupported guarantee, bonus, or commitment.
+
+7. ACTION
+Short value reminder:
+__________________________________________________
+
+Repeated primary CTA label:
+__________________________________________________
+
+Check:
+[ ] The final CTA requests the same action as the first CTA.
+[ ] No new offer appears in the final section.
+
+DISTRACTION AUDIT
+List every navigation item, link, offer, or invitation proposed for the page.
+
+Item: ____________________  Keep / Remove / Move downstream
+Item: ____________________  Keep / Remove / Move downstream
+Item: ____________________  Keep / Remove / Move downstream
+Item: ____________________  Keep / Remove / Move downstream
+Item: ____________________  Keep / Remove / Move downstream
+
+Remove or relocate items such as:
+[ ] Unrelated campaign navigation
+[ ] Social-media invitations
+[ ] A second lead asset
+[ ] An unrelated article or guide
+[ ] A service offer that requires a different commitment
+[ ] A downstream qualification action presented as a competing CTA
+
+HEADING-ONLY SCAN
+Read only these section names in order:
+
+1. Problem and promise
+2. Benefits
+3. Asset preview
+4. Audience fit
+5. Proof
+6. Objections
+7. Action
+
+Confirm that the order answers these questions:
+[ ] Am I in the right place?
+[ ] What will I gain?
+[ ] What exactly am I getting?
+[ ] Is it for me?
+[ ] Why should I believe this is useful?
+[ ] What might stop me?
+[ ] What should I do?
+
+FINAL ONE-DECISION CHECK
+[ ] The page supports one audience.
+[ ] The page presents one lead offer.
+[ ] Every section advances the same decision.
+[ ] Repeated CTAs use one consistent label.
+[ ] Competing offers and unrelated links have been removed or moved downstream.
+[ ] The outline contains enough specific content to guide the page build.
+
+Verified course plan date: 2026-10-31

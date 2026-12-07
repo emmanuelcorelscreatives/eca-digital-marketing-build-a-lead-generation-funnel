@@ -1,0 +1,15 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 38: Choose and Test the Opt-In Flow
+Resource: Mailchimp implementation reference
+Purpose: Provide source-grounded platform details supporting the demonstrated settings and record checks.
+
+Mailchimp describes single opt-in as immediate subscription after form submission and double opt-in as requiring confirmation. Its audience opt-in setting applies to Mailchimp signup forms, not automatically to form integrations. ([mailchimp.com](https://mailchimp.com/help/set-signup-preferences/))
+
+For an existing audience, Mailchimp places email opt-in controls under Audience settings and Form settings. ([mailchimp.com](https://mailchimp.com/help/set-signup-preferences/))
+
+Mailchimp’s permission-form settings offer marketing-choice fields and a Require at least one option to be selected control. Changing a permission checkbox after it has been used can affect the validity of previously collected consent. ([mailchimp.com](https://mailchimp.com/help/collect-consent-with-gdpr-forms/?locale=de%3Aunavailable))
+
+A contact profile can display marketing status, signup origin, and permission information. For contacts who used a permission-enabled form, its Settings tab can provide a submission timestamp linked to a text version of that form. ([mailchimp.com](https://mailchimp.com/help/about-contact-profile-pages/))
+
+Mailchimp’s audience export can include marketing permissions and CONFIRM_TIME, but its listed exclusions include email signup source; consult the contact profile for that source. ([mailchimp.com](https://mailchimp.com/help/view-export-contacts/?msockid=0d835c99c3dc60cf3eba4ae0c2b16172))
+
+Verified course plan date: 2026-10-31

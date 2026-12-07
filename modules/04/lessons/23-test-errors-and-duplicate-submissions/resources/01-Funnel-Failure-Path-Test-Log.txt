@@ -1,0 +1,62 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 23: Test Errors and Duplicate Submissions
+Resource: Funnel Failure-Path Test Log
+Purpose: Document visitor behavior, contact records, corrections, and retest outcomes for the required failure-path checks.
+
+FUNNEL FAILURE-PATH TEST LOG
+
+Project: ______________________________
+Private test page: ______________________________
+Form name: ______________________________
+Contact system: ______________________________
+Browser and version: ______________________________
+Test date and time: ______________________________
+Tester: ______________________________
+Owned test inboxes used: ______________________________
+Starting submission count: __________
+Starting matching-contact count: __________
+
+Use one row for every distinct action. Write the expected result before performing the action. Record only what you observe in the visitor interface and contact system.
+
+| Test ID | Condition | Test action | Expected visitor result | Expected record result | Observed visitor result | Observed submission result | Observed contact result | Status | Priority | Correction | Retest result |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| F01 | Missing required field | Leave one required field empty, complete the other fields, and select the submit button once. | Submission is blocked, the missing field is identified, and useful completed entries remain visible. | No accepted submission and no new contact. | | | | | | | |
+| F02 | Invalid email address | Enter "alex@" in the "Email" field and select the submit button once. | The form displays valid-email feedback and does not show success. | No accepted submission and no new contact. | | | | | | | |
+| F03 | Repeated valid submission | Submit once with an owned inbox, return to the form, and submit the identical email and values again. | Each accepted attempt has an understandable visitor outcome. | Record the exact submission count. Under standard HubSpot form behavior, the same email should remain one contact record. | | | | | | | |
+| F04 | Slow first load | In Chrome "Network", enable "Disable cache", select "Slow 4G", and run "Empty Cache and Hard Reload". | The page and form become visible and usable without critical missing elements. | No record should be created before submission. | | | | | | | |
+| F05 | Slow repeated action | With "Slow 4G" active, submit once. If the button remains active, select it one additional time, then reload the success state once. | The visitor receives clear processing and success feedback without contradictory states. | Record the exact submission count and matching-contact count. | | | | | | | |
+| F06 | Offer-access link | Open the offer-access link from the success state or latest delivery email. | The promised asset loads and is usable. | No unrelated contact is created. | | | | | | | |
+| F07 | Delivery recovery route | Follow the delayed-delivery help, resend, or alternate-access route. | The promised recovery action works and does not create a loop. | Record any additional submission or contact change. | | | | | | | |
+| F08 | Additional journey link | Test any other link between the form, success state, delivery message, and asset. | The intended destination and content load. | Record any unexpected record change. | | | | | | | |
+
+STATUS AND PRIORITY RULES
+
+Pass: The visitor experience and contact-system result both match the written expectation.
+
+Blocker: The visitor cannot submit the form, receive confirmation, recover delivery, or access the promised offer.
+
+Major: The test creates unnecessary contact records, accepts invalid information, gives no clear processing feedback, produces conflicting success states, or leads to the wrong destination.
+
+Minor: The visitor can complete the journey, but the feedback or destination is confusing.
+
+RETEST CHECKLIST
+
+[ ] Publish or save the correction before retesting.
+[ ] Repeat the original test action without making it easier.
+[ ] Use the same test condition and browser mode.
+[ ] Record the new visitor result.
+[ ] Record the new submission count.
+[ ] Record the matching-contact count.
+[ ] Confirm the intended link destination or asset.
+[ ] Mark the row passed only when both the interface and records match the expectation.
+
+FINAL REVIEW
+
+Missing-field test documented: Yes / No
+Invalid-address test documented: Yes / No
+Duplicate-submission test documented: Yes / No
+Slow-loading test documented: Yes / No
+Broken-link tests documented: Yes / No
+Highest-priority failures corrected and retested: Yes / No
+Remaining issue, owner, and follow-up date: ______________________________
+
+Verified course plan date: 2026-10-31

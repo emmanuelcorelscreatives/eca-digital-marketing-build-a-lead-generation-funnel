@@ -1,0 +1,39 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 41: Handle Delivery and List Problems
+Resource: List Health Triage Worksheet
+Purpose: A paste-ready worksheet for recording evidence, classifying list-health problems, and assigning a correction, investigation, or suppression action.
+
+PASTE-READY PRACTICE DATA
+Paste this tab-separated block into cell A1 of a blank Google Sheets file.
+
+Contact ID	Evidence	Deliverability	Permission	Classification	Action	Follow-up
+T-001	Server response: recipient does not exist	No	Confirmed	Hard bounce	Suppress	Request corrected address through trusted route; keep old address suppressed
+T-002	Mailbox full; first occurrence	Temporary	Confirmed	Soft bounce	Investigate	Review provider reason and delivery history
+T-003	Recipient selected Report spam	Unknown	Revoked	Complaint	Suppress	Review source and message match; require fresh opt-in
+T-004	Invalid format: maya.example.com	No	Confirmed	Invalid address	Suppress	Ask person to resubmit; do not guess
+T-005	Import has no source, timestamp, or permission wording	Unknown	Unverified	Consent problem	Suppress	Find evidence or use approved signup route
+T-006	Copied from public directory	Unknown	None	Scraped contact	Suppress	Reject import; do not send
+
+BLANK RECORD TEMPLATE
+Contact ID:
+Evidence observed:
+Deliverability: Yes / No / Temporary / Unknown
+Permission: Confirmed / Revoked / Unverified / None
+Classification: Hard bounce / Soft bounce / Complaint / Invalid address / Consent problem / Scraped or purchased contact
+Action: Correct / Investigate / Suppress
+Follow-up owner:
+Reason and date:
+
+DECISION KEY
+Correct: Use only when a corrected address or permission record comes from an authoritative source, such as a new form submission or direct confirmation. Preserve the old invalid address as suppressed.
+Investigate: Use for temporary or ambiguous evidence, such as a first soft bounce. Review the provider’s detailed reason and the record’s delivery history.
+Suppress: Use for hard bounces, complaints, unresolved invalid addresses, unverified consent, and purchased, rented, or scraped contacts. Keep the suppression reason with the record so it cannot be accidentally re-imported for marketing.
+
+FINAL REVIEW
+1. What exact evidence did I observe?
+2. Does the evidence concern deliverability, permission, or both?
+3. Is the problem permanent, temporary, or unresolved?
+4. Did I assign Correct, Investigate, or Suppress?
+5. Did I record the reason and date?
+6. Will every marketing send exclude records marked Suppress?
+
+Verified course plan date: 2026-10-31

@@ -1,0 +1,78 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 32: Create a Traffic Hypothesis
+Resource: Traffic Hypothesis Worksheet
+Purpose: Turn one selected traffic channel into a specific, checkable acquisition expectation.
+
+TRAFFIC HYPOTHESIS WORKSHEET
+
+Project or funnel:
+
+Selected channel:
+
+1. AUDIENCE
+Name the specific people and situation expected to make the message relevant.
+
+Audience:
+
+2. MESSAGE
+State the central idea or promise the audience will encounter. Keep it aligned with the lead offer.
+
+Message:
+
+3. PLACEMENT
+Name the specific location within the selected channel. A channel such as partnerships, communities, search-led content or paid search is not specific enough by itself.
+
+Placement:
+
+4. EXPECTED CLICK BEHAVIOR
+State what you expect a relevant person to click or visit. Do not insert a guaranteed traffic or lead total.
+
+Expected click behavior:
+
+5. CLICK RATIONALE
+Explain why the intended audience should consider the click worthwhile. Name the immediate value rather than saying the audience will click because they are interested.
+
+Click rationale:
+
+6. NEXT ACTION
+State the one primary action expected after the click.
+
+Next action:
+
+7. TEST PERIOD
+Use exact start and end dates, a defined number of placements or both.
+
+Start date:
+End date:
+Defined placements or exposures:
+
+ASSEMBLY TEMPLATE
+From [start] through [end], placing [message] in [placement] should prompt [audience] to [expected click behavior]. They have a reason to click because [click rationale]. After clicking, the expected next action is [next action].
+
+QUALITY CHECK
+[ ] One specific audience is named.
+[ ] The message matches the lead offer.
+[ ] The placement is more specific than the channel.
+[ ] The expected click behavior is observable.
+[ ] The click rationale explains immediate value.
+[ ] One next action is named.
+[ ] The period has a clear boundary.
+[ ] The statement does not guarantee leads, customers or sales.
+
+WORKED EXAMPLE
+Audience: Independent fitness studio owners who manage their own marketing and have seen trial signups slow.
+
+Message: Find the seven leaks that may stop local website visitors from starting a trial.
+
+Placement: Second editorial slot in two issues of a partner newsletter for independent fitness businesses.
+
+Expected click behavior: Readers who recognize the problem click the checklist link to inspect the offer.
+
+Click rationale: The checklist promises a quick, practical diagnosis without requiring software, a purchase or a call.
+
+Next action: Submit the form to receive the 7-Point Trial Signup Page Checklist.
+
+Test period: November 9 through November 20, 2026, covering two newsletter editions.
+
+Combined hypothesis: From November 9 through November 20, 2026, placing a message about finding seven trial-signup leaks in the second editorial slot of two partner-newsletter editions should prompt independent fitness studio owners with slowing trial signups to click the checklist link. They have a reason to click because the checklist offers a quick, practical diagnosis without requiring software, a purchase or a call. After clicking, the expected next action is to submit the landing-page form for the 7-Point Trial Signup Page Checklist.
+
+Verified course plan date: 2026-10-31

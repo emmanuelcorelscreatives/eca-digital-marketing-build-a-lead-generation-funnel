@@ -1,0 +1,93 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 47: Build Timing, Links and Goal Exits
+Resource: Four-Email Sequence Implementation and Test Checklist
+Purpose: Use this checklist to configure the schedule, verify functional links and personalization, and record the unsubscribe and conversion-exit tests before broader subscriber review.
+
+FOUR-EMAIL SEQUENCE IMPLEMENTATION AND TEST CHECKLIST
+
+WORKFLOW DETAILS
+[ ] Platform: ______________________________
+[ ] Workflow name: _________________________
+[ ] Intended lead source: ___________________
+[ ] Required subscribed status: _____________
+[ ] Re-enrollment is off, or its approved reason is recorded: ______________________________
+
+EMAIL ASSETS
+[ ] 01 Deliver and Orient is configured as an automated email.
+[ ] 02 Take One Action is configured as an automated email.
+[ ] 03 Address an Objection is configured as an automated email.
+[ ] 04 Invite a Fit Assessment is configured as an automated email.
+
+PERSONALIZATION
+[ ] Every first-name token has the fallback value “there.”
+[ ] Preview with a known first name displays the stored name correctly.
+[ ] Preview with a blank first name displays “there.”
+[ ] Subject-line personalization has also been checked, if used.
+
+LINK TEST LOG
+Email 1 asset link
+Expected destination: ______________________
+Observed destination: ______________________
+Result: [ ] Pass [ ] Fix required
+
+Email 2 action or resource link
+Expected destination: ______________________
+Observed destination: ______________________
+Result: [ ] Pass [ ] Fix required
+
+Email 3 evidence or example link
+Expected destination: ______________________
+Observed destination: ______________________
+Result: [ ] Pass [ ] Fix required
+
+Email 4 booking or offer link
+Expected destination: ______________________
+Observed destination: ______________________
+Result: [ ] Pass [ ] Fix required
+
+[ ] Every additional text, image, and footer link has its own tested row.
+[ ] A native unsubscribe or preference-management link is present.
+
+TIMING
+[ ] Email 1: day 0, no preceding delay.
+[ ] Delay after Email 1: 2 calendar days.
+[ ] Email 2: day 2.
+[ ] Delay after Email 2: 2 calendar days.
+[ ] Email 3: day 4.
+[ ] Delay after Email 3: 3 calendar days.
+[ ] Email 4: day 7.
+[ ] “Business days only” is off, or the intentional alternative is documented.
+[ ] Workflow Timing settings do not unintentionally move scheduled actions.
+[ ] Any approved schedule adaptation is recorded here: ______________________________
+
+UNSUBSCRIBE EXIT
+[ ] Subscribed status is included in workflow eligibility.
+[ ] Contacts are removed when they no longer meet eligibility conditions.
+[ ] Controlled unsubscribe test contact: ______________________________
+[ ] The subscription choice was reflected on the contact record.
+[ ] The contact left the workflow.
+[ ] No later email remained queued.
+Result: [ ] Pass [ ] Fix required
+Notes: ____________________________________
+
+CONVERSION EXIT
+[ ] Goal property or event: Fit assessment booked
+[ ] Goal value: True
+[ ] Controlled conversion test contact: ______________________________
+[ ] The booking process updated the goal property or event.
+[ ] The contact left the workflow before the next email.
+Result: [ ] Pass [ ] Fix required
+Notes: ____________________________________
+
+PRE-PUBLISH REVIEW
+[ ] Automatic workflow test shows the correct email order.
+[ ] Automatic workflow test shows delays of 2, 2, and 3 days.
+[ ] Enrollment criteria match the approved automation map.
+[ ] Unsubscribe exit is enabled.
+[ ] Conversion goal is enabled.
+[ ] Existing matching contacts will not be enrolled unexpectedly.
+[ ] The workflow is published only after every required fix above is complete.
+
+Completed by: ______________________________
+Date: _____________________________________
+
+Verified course plan date: 2026-10-31

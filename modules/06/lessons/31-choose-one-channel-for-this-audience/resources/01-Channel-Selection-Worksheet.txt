@@ -1,0 +1,56 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 31: Choose One Channel for This Audience
+Resource: Channel Selection Worksheet
+Purpose: Compare the four channel routes with consistent evidence and select one primary channel.
+
+CHANNEL SELECTION WORKSHEET
+
+PROJECT INPUTS
+Business:
+Audience:
+Lead offer:
+Primary conversion action:
+Available time per week:
+Total pilot cash limit:
+Existing distribution assets:
+Confirmed community access:
+Confirmed partner access:
+
+SCORING GUIDE
+1 = Weak fit for this pilot
+2 = Below workable
+3 = Workable with tradeoffs
+4 = Good fit
+5 = Strong fit for this pilot
+
+A higher score must always mean a better fit. For Time fit and Cash fit, score how comfortably the channel fits the available resource. Low time pressure or low direct expense therefore receives a higher score.
+
+BLANK COMPARISON TABLE
+Channel	Audience access	Intent	Time fit	Cash fit	Measurability	Total	Evidence	Decision
+Search-led content						=SUM(B2:F2)		
+Relevant communities						=SUM(B3:F3)		
+Partnerships						=SUM(B4:F4)		
+Paid search						=SUM(B5:F5)		
+
+EVIDENCE QUESTIONS
+Audience access: Can this route realistically reach a concentrated group of the defined audience?
+Intent: What is the audience trying to accomplish while using this route?
+Time fit: Can the route be prepared and sustained with the available weekly hours?
+Cash fit: Do its media, placement, sponsorship, production, and tool costs fit comfortably inside the cash limit?
+Measurability: Can exposure, visits, and submissions be observed with realistically available reporting?
+
+WORKED COURSE EXAMPLE — DECISION RATINGS, NOT PERFORMANCE RESULTS
+Channel	Audience access	Intent	Time fit	Cash fit	Measurability	Total
+Search-led content	4	4	3	5	4	20
+Relevant communities	4	2	2	5	2	15
+Partnerships	3	3	2	4	3	15
+Paid search	4	5	3	1	5	18
+
+DECISION RECORD
+Primary channel:
+Reason it fits the audience and available resources:
+Closest alternative:
+Reason the alternative is not primary:
+Any score of 1 that represents a hard constraint:
+Evidence that must be reviewed before reconsidering the decision:
+
+Verified course plan date: 2026-10-31

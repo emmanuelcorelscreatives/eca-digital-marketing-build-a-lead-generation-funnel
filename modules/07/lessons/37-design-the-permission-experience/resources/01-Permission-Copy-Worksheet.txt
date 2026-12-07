@@ -1,0 +1,97 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 37: Design the Permission Experience
+Resource: Permission Copy Worksheet
+Purpose: Draft and audit separate language for requested asset delivery and optional ongoing marketing.
+
+PERMISSION COPY WORKSHEET
+
+1. PROJECT DETAILS
+Business or sender name: ______________________________
+Requested lead asset: _________________________________
+Optional email series or marketing program: ___________
+
+2. REQUESTED DELIVERY
+Complete these fields before writing the sentence.
+
+Recognizable sender: __________________________________
+Exact asset name: _____________________________________
+Delivery method: ______________________________________
+
+Delivery sentence template:
+[Sender] will [delivery action] the [asset name] to the [contact detail] you provide.
+
+Your delivery sentence:
+_______________________________________________________
+_______________________________________________________
+
+Separation sentence template:
+You can receive the [asset name] without joining the optional [email series or marketing program].
+
+Your separation sentence:
+_______________________________________________________
+_______________________________________________________
+
+3. OPTIONAL MARKETING
+Identify each part of the proposed marketing before combining the copy.
+
+Sender: _______________________________________________
+Educational message types: ____________________________
+Promotional message types: ____________________________
+Initial frequency or sequence: _________________________
+Continuing maximum frequency: _________________________
+Withdrawal method stated in plain language: ___________
+
+Optional checkbox template:
+Yes, send me [sender]’s [series or program name]. It includes [educational content] and [promotional content]. Expect [initial frequency], then [continuing frequency]. You can unsubscribe at any time.
+
+Your optional checkbox label:
+_______________________________________________________
+_______________________________________________________
+_______________________________________________________
+
+The checkbox should be unchecked when the form first loads.
+
+4. PERMISSION-STATUS MESSAGES
+
+When optional marketing is selected:
+Your [asset name] is on the way. You also joined [sender]’s [series or program]. Expect [frequency].
+
+Your selected-status message:
+_______________________________________________________
+_______________________________________________________
+
+When optional marketing is not selected:
+Your [asset name] is on the way. You did not join the optional [series or program].
+
+Your not-selected status message:
+_______________________________________________________
+_______________________________________________________
+
+5. FINAL AUDIT
+[ ] The sender is named clearly and is recognizable from the page.
+[ ] The requested asset and its delivery method are stated accurately.
+[ ] The optional marketing copy names both educational and promotional message types.
+[ ] The copy states a specific initial and continuing frequency.
+[ ] The person can receive the requested asset without selecting optional marketing.
+[ ] The optional marketing choice uses a positive statement.
+[ ] The optional checkbox is not selected by default.
+[ ] The wording explains that future marketing can be stopped.
+[ ] A privacy-notice link supplements rather than replaces the visible choice.
+[ ] The selected and not-selected status messages match the person’s choice.
+[ ] Internal terms such as “nurture campaign” have been replaced with audience-friendly language.
+[ ] Every promise matches the messages and frequency the funnel is designed to deliver.
+
+WORKED EXAMPLE
+
+Requested delivery:
+Northstar Fitness Studio will email the Desk-Worker Mobility Checklist to the address you provide. You can receive the checklist without joining the optional email series.
+
+Optional marketing:
+Yes, send me Northstar Fitness Studio’s mobility email series. It includes practical movement tips and invitations to book a fit-assessment call. Expect up to four emails in the first seven days, then up to two studio emails per month. You can unsubscribe at any time.
+
+Selected status:
+Your checklist is on the way. You also joined Northstar Fitness Studio’s mobility email series. Expect up to four emails in the first seven days, then up to two studio emails per month.
+
+Not-selected status:
+Your checklist is on the way. You did not join the optional mobility email series.
+
+Verified course plan date: 2026-10-31

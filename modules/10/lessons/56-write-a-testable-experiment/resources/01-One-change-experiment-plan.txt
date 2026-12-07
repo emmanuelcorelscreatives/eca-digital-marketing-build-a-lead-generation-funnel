@@ -1,0 +1,36 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 56: Write a Testable Experiment
+Resource: One-change experiment plan
+Purpose: Fill in the decisions that must be made before launching a funnel experiment.
+
+COPY AND COMPLETE BEFORE LAUNCH
+Plan date: ______
+Working diagnosis from the funnel review: ______
+Audience and offer: ______
+Original experience: ______
+One proposed change: ______
+Elements kept unchanged: ______
+Hypothesis — If I change ______, I expect ______ to change because ______.
+Primary metric — Numerator: ______. Denominator: ______. Counting rules and excluded test traffic: ______. Source of counts: ______.
+Guardrail 1 — What must not worsen: ______. Calculation: ______. Limit: ______. Observation window: ______.
+Guardrail 2 — What must not worsen: ______. Calculation: ______. Limit: ______. Observation window: ______.
+Exposure window: ______. Routine safety check: ______. Time allowed for delayed outcomes: ______.
+Minimum amount of data required for a decision: ______.
+Success threshold for the primary metric: ______.
+Decision rule — Adopt if ______. Keep the original if ______. Mark inconclusive if ______. Pause immediately if ______.
+Save the dated plan before launch. Record interruptions without changing the original thresholds.
+
+WORKED EXAMPLE — PLANNED CRITERIA, NOT RESULTS
+Audience and offer: Fitness-studio owners; free website checklist delivered by email.
+Original button: Get the checklist.
+Only change: Send me the checklist.
+Unchanged: Headline, offer, form fields, delivery email, and traffic plan.
+Hypothesis: Clearer wording about email delivery will increase accepted-submission rate.
+Primary metric: Accepted checklist submissions divided by eligible landing-page visits during the fourteen-day exposure window; at most one accepted submission per visit; owned test visits excluded; identical counting rules for both wordings.
+Lead-fit guardrail: Qualified leads within seven days of submission divided by accepted submissions; new wording must not be more than five percentage points lower.
+Delivery guardrail: Failed checklist deliveries divided by accepted submissions must be at or below two percent; pause immediately for a broken asset-access link.
+Review: Fourteen complete exposure days, daily delivery checks, then seven more days for lead-fit status. Require at least two hundred eligible visits per wording; otherwise mark inconclusive.
+Decision: Adopt only when the new wording improves the primary rate by at least two percentage points, both wordings meet the visit minimum, and neither guardrail is breached. Otherwise keep the original or mark the outcome inconclusive, as applicable. These example thresholds are planning choices, not a statistical guarantee.
+
+Further reading: Google documents spreadsheet creation and cell editing. ([support.google.com](https://support.google.com/docs/answer/6000292?hl=en-GI)) Microsoft Research describes simple, measurable hypotheses and guardrail metrics. ([microsoft.com](https://www.microsoft.com/en-us/research/articles/patterns-of-trustworthy-experimentation-pre-experiment-stage/)) Its experiment-design checklist includes deciding the minimum effect, duration, and shutdown criteria before a test. ([microsoft.com](https://www.microsoft.com/en-us/research/wp-content/uploads/2020/06/2019-FabijanDmitrievOlssonBoschVermeerLewis_Three-Key-Checklists_ICSE_SEIP.pdf))
+
+Verified course plan date: 2026-10-31

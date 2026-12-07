@@ -1,0 +1,70 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 25: Find Audience Search Questions
+Resource: Audience Search Question Worksheet
+Purpose: Collect candidate audience phrases, document their sources, identify the likely searcher task, and classify each phrase as informational, comparison, or action-oriented.
+
+AUDIENCE SEARCH QUESTION WORKSHEET
+
+Copy the following headers into a spreadsheet:
+
+Candidate phrase	Source	Intent clue	Likely task	Intent class	Notes
+
+CLASSIFICATION GUIDE
+
+Informational
+The searcher appears to want to learn, understand, diagnose, find instructions, or complete a task.
+Common clues: how, why, what, guide, checklist, ideas, examples.
+Task test: “The searcher wants to understand or do something.”
+
+Comparison
+The searcher appears to want to compare alternatives, approaches, products, providers, or categories before choosing.
+Common clues: vs, versus, best, alternatives, reviews, compare, option A and option B.
+Task test: “The searcher wants to choose between options.”
+
+Action-oriented
+The searcher appears ready to take a concrete commercial or conversion action.
+Common clues: hire, book, buy, service, quote, consultation, company, near me, location name.
+Task test: “The searcher wants to contact, hire, book, or buy.”
+
+WORKED EXAMPLE
+
+Candidate phrase	Source	Intent clue	Likely task	Intent class	Notes
+why do gym website visitors leave without booking	Voice-of-customer sheet	why	diagnose why visitors leave without booking	Informational	Original: People visit, but I don’t know why they leave without booking.
+gym website redesign vs landing page	Voice-of-customer sheet	vs	compare two approaches	Comparison	Original: I’m not sure whether I need a full redesign or just a landing page.
+hire someone to audit my fitness studio website	Voice-of-customer sheet	hire	find a provider	Action-oriented	Original: I need someone to review the site before our next promotion.
+gym and fitness studio website audit checklist	Result title	checklist	learn what to inspect	Informational	Relevant to the checklist offer.
+Google Ads vs Meta Ads for gyms	Result title	vs	compare two marketing channels	Comparison	Relevant to fitness-studio lead generation.
+fitness studio website design	Result title	service category	find a website provider	Action-oriented	Medium confidence; could also mean inspiration or comparison.
+fitness studio website design Austin	Candidate variation	location name	find a provider in a market	Action-oriented	Replace the city with the audience’s real market when location matters.
+fitness studio website design quote	Candidate variation	quote	request or evaluate a provider	Action-oriented	Clearer transaction wording than the broader design phrase.
+
+BLANK COLLECTION ROWS
+
+1.					
+2.					
+3.					
+4.					
+5.					
+6.					
+7.					
+8.					
+9.					
+10.					
+11.					
+12.					
+
+QUALITY CHECK
+
+[ ] Each row contains one candidate phrase.
+[ ] Each phrase is relevant to the defined audience, problem, offer, or next step.
+[ ] The source identifies where the wording came from.
+[ ] The likely-task cell completes the idea: “The searcher wants to...”
+[ ] Each phrase has one primary intent class.
+[ ] Ambiguous phrases include an explanation in the notes.
+[ ] Minor wording duplicates have been merged.
+[ ] Broad topics that reveal no useful task have been removed.
+[ ] The sheet contains at least three useful informational phrases.
+[ ] The sheet contains at least three useful comparison phrases.
+[ ] The sheet contains at least three useful action-oriented phrases.
+[ ] No search-volume, ranking, or traffic claim has been inferred from a visible phrase.
+
+Verified course plan date: 2026-10-31

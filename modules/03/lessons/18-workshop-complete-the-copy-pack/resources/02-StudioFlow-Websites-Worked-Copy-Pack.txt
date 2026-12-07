@@ -1,0 +1,189 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 18: Workshop: Complete the Copy Pack
+Resource: StudioFlow Websites Worked Copy Pack
+Purpose: Provide a complete fictional example of a lead asset and matching landing-page, form, confirmation, and thank-you copy.
+
+STUDIOFLOW WEBSITES — WORKED COPY PACK
+
+PROMISE SPINE
+Audience: Independent fitness-studio owners
+Problem: An unclear path from website visit to trial-session inquiry
+Asset: Free 7-Point Fitness Studio Website Lead Checklist
+Immediate outcome: Spot gaps and choose one fix to prioritize
+Required action: Submit an email address
+Delivery: Access on the thank-you page and a copy sent by email
+Optional marketing: One practical website tip each week
+Qualified next step: Request a 20-minute Website Fit Assessment
+
+LANDING PAGE
+
+Headline
+Make your fitness studio website easier to act on.
+
+Supporting statement
+Use the free 7-point checklist to check whether visitors can understand your trial offer, submit an inquiry, and know what happens next.
+
+Benefits
+• Identify gaps in the path to a trial-session inquiry.
+• Check the page, form, confirmation, and next step together.
+• Choose one improvement to prioritize.
+
+What the checklist covers
+The checklist reviews seven visible parts of the inquiry journey: audience clarity, the trial offer, the primary action, the form, confirmation, trust information, and the next step.
+
+Audience fit
+This checklist is for independent fitness-studio owners reviewing a public website. You don’t need analytics data or access to a page builder to complete it.
+
+Transparent process statement
+Each check asks you to locate a specific piece of visitor-facing information and mark it Clear, Unclear, or Missing.
+
+Primary button
+Get the 7-point checklist
+
+FORM
+
+First name — Optional
+Email address — Required
+Website URL — Optional
+
+Field helper
+We’ll show the checklist on the next page and send a copy to this address.
+
+Optional marketing checkbox
+[ ] Yes, send me one practical website tip each week from StudioFlow Websites. I can unsubscribe at any time.
+
+Submission button
+Get the 7-point checklist
+
+CONFIRMATION
+
+Success—your checklist is ready.
+
+THANK-YOU PAGE
+
+Heading
+Your 7-point checklist is ready.
+
+Delivery instructions
+Select the button below to open the checklist. We’ll also send a copy to the email address you entered.
+
+Asset-access button
+Open the 7-point checklist
+
+Recovery instruction
+If the email is delayed, use the button above; you don’t need to submit the form again.
+
+Qualified next step heading
+Want a second set of eyes?
+
+Qualified next-step copy
+If you run an independent fitness studio and want an outside review, request a 20-minute Website Fit Assessment. We’ll review your public website and consider whether a focused website project fits.
+
+Qualified next-step button
+Request a Website Fit Assessment
+
+LEAD ASSET
+
+7-POINT FITNESS STUDIO WEBSITE LEAD CHECKLIST
+
+Use this checklist to review the path from a first website visit to a trial-session inquiry. For each point, mark Clear, Unclear, or Missing. When you finish, choose one improvement to prioritize.
+
+1. AUDIENCE CLARITY
+Can a new visitor tell who the studio serves from the first section of the page?
+
+Look for:
+• The type of training or service offered
+• The people the studio is designed to help
+• Any important location or participation requirement
+
+Status: Clear / Unclear / Missing
+Notes:
+
+2. TRIAL OFFER
+Can the visitor identify the available first step, such as a trial session, introductory class, or consultation?
+
+Look for:
+• The name of the offer
+• What the visitor receives
+• Any essential eligibility or scheduling condition
+
+Status: Clear / Unclear / Missing
+Notes:
+
+3. PRIMARY ACTION
+Does the page name one clear action for a visitor who is interested in the trial offer?
+
+Look for:
+• A specific action such as requesting or booking a trial session
+• Consistent button wording
+• Supporting copy that explains what happens after clicking
+
+Status: Clear / Unclear / Missing
+Notes:
+
+4. FORM
+Does the form explain what information is required and why the visitor is providing it?
+
+Look for:
+• Clear field labels
+• Optional fields marked as optional
+• A submission button that matches the promised action
+
+Status: Clear / Unclear / Missing
+Notes:
+
+5. CONFIRMATION
+After submission, will the visitor know that the request was accepted and what happens next?
+
+Look for:
+• A clear success message
+• A delivery or response expectation
+• A recovery instruction when appropriate
+
+Status: Clear / Unclear / Missing
+Notes:
+
+6. TRUST INFORMATION
+Does the page support important claims with permissioned proof or a transparent explanation of the process?
+
+Look for:
+• Permissioned testimonials or reviews
+• Clearly labeled examples
+• A specific explanation of the service or review process
+
+Status: Clear / Unclear / Missing
+Notes:
+
+7. NEXT STEP
+Does the journey explain the next suitable action without replacing the offer already promised?
+
+Look for:
+• The completed trial-session request or asset delivery first
+• A relevant next action
+• A clear description of who the next action suits
+
+Status: Clear / Unclear / Missing
+Notes:
+
+CHOOSE ONE IMPROVEMENT
+Review the seven status marks. Choose the first Unclear or Missing item that prevents a visitor from understanding or completing the inquiry journey.
+
+Priority area:
+Sentence or instruction to revise:
+Planned improvement:
+
+OPTIONAL OUTSIDE REVIEW
+If you run an independent fitness studio and want an outside review, request a 20-minute Website Fit Assessment. StudioFlow Websites will review the public website and consider whether a focused website project fits.
+
+FINAL COPY-PACK STATUS
+Audience: Consistent
+Asset name and format: Consistent
+Promised count: Seven checks present
+Immediate benefit: Delivered
+Primary action: Consistent
+Delivery expectation: Consistent
+Optional marketing: Separate
+Qualified next step: Relevant and identified
+Open mismatch items: None
+Status: Approved for page build
+
+Verified course plan date: 2026-10-31

@@ -1,0 +1,70 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 22: Deliver the Offer and Confirm Success
+Resource: Asset Delivery Setup and Success-Path Check
+Purpose: Provides reusable delivery copy, implementation fields and pass conditions for one successful asset-delivery test.
+
+ASSET DELIVERY SETUP AND SUCCESS-PATH CHECK
+
+IMPLEMENTATION DETAILS
+Form name: ______________________________
+Promised asset: __________________________
+Verified public HTTPS address: ___________
+Form email field: ________________________
+Owned test inbox: ________________________
+Expected delivery window: _______________
+
+PUBLIC ACCESS CHECK
+[ ] Open the asset address in a private or incognito browser window.
+[ ] Confirm that the correct asset opens.
+[ ] Confirm that no account, password or access request is required.
+[ ] Copy the verified public address for the form settings.
+
+DELIVERY EMAIL
+To: Select the form's submitted email field.
+Trigger: Send when an accepted submission is received.
+Delay: Off for the requested asset-delivery message.
+
+Subject:
+Your [Asset Name]
+
+Email copy:
+Your [asset name] is ready.
+
+Open the [Asset Name]
+
+[Add one short instruction explaining how to begin using the asset.]
+
+[ ] Link “Open the [Asset Name]” to the verified public asset address.
+[ ] Keep the message limited to delivering the requested asset.
+[ ] Save the email.
+
+SUCCESS-PAGE COPY
+Success — your [asset name] request was received.
+
+We sent the [asset name] to the email address you entered.
+
+If it has not arrived within [delivery window], check spam or promotions. You can also open the [asset name] now.
+
+Open the [Asset Name]
+
+[ ] Link “Open the [Asset Name]” to the same verified asset address.
+[ ] Save the success page.
+
+ONE SUCCESSFUL TEST
+Test date and time: ______________________
+Test inbox used: _________________________
+
+[ ] Submit the form once with valid information.
+[ ] Confirm that the form changes to the success page.
+[ ] Confirm that the success message states that the request was received.
+[ ] Confirm that the message explains where the delivery email was sent.
+[ ] Confirm that the recovery link is visible without another submission.
+[ ] Open the recovery link and confirm that the correct asset loads.
+[ ] Open the delivery email in the owned test inbox.
+[ ] Confirm that the email subject clearly names the asset.
+[ ] Open the email link and confirm that it reaches the same asset.
+[ ] Confirm that neither access route requires a login or permission request.
+
+PASS CONDITION
+An accepted submission displays a clear success message, sends the requested asset to the submitted email address and provides a visible route to the same asset if the email is delayed.
+
+Verified course plan date: 2026-10-31

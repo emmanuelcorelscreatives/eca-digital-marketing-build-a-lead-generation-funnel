@@ -1,0 +1,33 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 9: Build a Voice-of-Customer Sheet
+Resource: Voice-of-customer worksheet and fictional practice data
+Purpose: Provide a two-tab structure, reproducible practice entries, and a concise check for source-linked pattern coding.
+
+Create two tabs in Google Sheets named Notes and Voice of customer. The entries below are invented practice material, not customer research. Paste each tab-separated block into cell A1 of its named tab. After pasting, turn each Source location value in Voice of customer into a link to the indicated Notes cell using Insert > Link > Select a range of cells to link. Check each link.
+
+Notes tab:
+Note ID	Source record	Practice situation	Exact language
+Q1	S1	Invented practice note: small fitness-studio owner	Our class schedule changes every week, so the website is always behind.
+Q2	S1	Invented practice note: same owner	I'm worried a new site will be another thing I have to maintain.
+Q3	S2	Invented practice note: another small fitness-studio owner	I update the schedule on Instagram, but the website still shows last month's classes.
+Q4	S2	Invented practice note: same owner	If people can't book from their phones, they message me instead.
+Q5	S3	Invented practice note: third small fitness-studio owner	I just want a schedule I can change once without chasing someone.
+Q6	S3	Invented practice note: same owner	I want someone to book a trial class without sending me a message first.
+
+Voice of customer tab:
+Source record	Source location	Exact language	Problem	Objection	Desired result	Pattern code
+S1	Notes!D2	Our class schedule changes every week, so the website is always behind.	Schedule becomes outdated between updates			Schedule updates
+S1	Notes!D3	I'm worried a new site will be another thing I have to maintain.		Concern about ongoing maintenance		Maintenance worry
+S2	Notes!D4	I update the schedule on Instagram, but the website still shows last month's classes.	Schedule information differs across channels			Schedule updates
+S2	Notes!D5	If people can't book from their phones, they message me instead.	Phone booking leads to manual messages			Self-service booking
+S3	Notes!D6	I just want a schedule I can change once without chasing someone.			Update the schedule once without relying on someone else	Schedule updates
+S3	Notes!D7	I want someone to book a trial class without sending me a message first.			Let someone book a trial class without a message	Self-service booking
+
+Pattern summary for the practice entries:
+Pattern	Excerpts	Distinct source records	What the language suggests
+Schedule updates	3	3: S1, S2, S3	Several practice excerpts concern keeping schedules accurate
+Self-service booking	2	2: S2, S3	Two practice excerpts concern booking without manual messages
+Maintenance worry	1	1: S1	One practice excerpt expresses concern about upkeep
+
+For your own material, replace the practice rows with sourced excerpts. Keep exact language separate from your interpretation; link each row to its particular source location; count both excerpts and distinct source records; describe repetitions as patterns in the material you examined.
+
+Verified course plan date: 2026-10-31

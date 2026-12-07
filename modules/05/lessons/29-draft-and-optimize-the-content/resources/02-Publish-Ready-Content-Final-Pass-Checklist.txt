@@ -1,0 +1,47 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 29: Draft and Optimize the Content
+Resource: Publish-Ready Content Final-Pass Checklist
+Purpose: Provides a repeatable quality check for the student's completed content asset.
+
+PUBLISH-READY CONTENT FINAL-PASS CHECKLIST
+
+Reader task
+[ ] The content completes the task selected in the approved brief.
+[ ] The reader receives the necessary answer before encountering the offer.
+[ ] No promised section is missing or left as a placeholder.
+
+Title and structure
+[ ] The title describes the real subject and practical purpose.
+[ ] Each major section has a heading that describes its topic or task.
+[ ] Reading only the title and headings reveals a logical path.
+
+Usefulness
+[ ] Important advice includes a concrete example, action, or question.
+[ ] Specific nouns and verbs replace vague phrases.
+[ ] Repeated points, padded introductions, and filler have been removed.
+[ ] The content ends when the reader's task is complete rather than at an arbitrary word count.
+
+Claims and evidence
+[ ] Every factual claim that requires proof has been checked against a suitable source.
+[ ] The final wording does not claim more than the source supports.
+[ ] Examples, opinions, and recommendations are not presented as measured facts.
+[ ] Testimonials, statistics, and performance claims are accurate and supportable.
+
+Links
+[ ] Every link opens the intended destination.
+[ ] Linked words describe the destination or action.
+[ ] Generic wording such as "click here" and "learn more" has been replaced.
+[ ] Unnecessary or distracting links have been removed.
+
+Offer
+[ ] The call to action appears after the content has completed its main task.
+[ ] The linked text names the lead offer clearly.
+[ ] The offer helps the reader continue the work started in the content.
+[ ] The call to action does not add a new unsupported promise.
+
+Final review
+[ ] The asset has been read aloud once.
+[ ] Awkward, overly long, or ambiguous sentences have been revised.
+[ ] Spelling, punctuation, and visible formatting errors have been resolved.
+[ ] The final version contains no comments, internal notes, or drafting placeholders.
+
+Verified course plan date: 2026-10-31

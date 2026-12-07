@@ -1,0 +1,84 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 3: Choose Your Business and Conversion Goal
+Resource: Project Funnel Decisions Worksheet
+Purpose: Document one business, its operating boundaries, one offer direction, one primary conversion action, and one qualification rule.
+
+PROJECT FUNNEL DECISIONS
+
+Complete every field with one clear choice.
+
+1. BUSINESS
+Business name:
+
+Permission basis:
+[ ] I own this business.
+[ ] I am authorized to support this business.
+[ ] I am using the supplied fictional example.
+
+Check: Does this entry name one specific organization, division, or service line?
+
+2. GEOGRAPHIC MARKET
+Area the business can genuinely serve:
+
+Check: Can the business deliver, accept payment, and provide support throughout this area?
+
+3. SERVICE CAPACITY
+Maximum new customers, clients, projects, appointments, or onboarding commitments the business can fulfill during a relevant period:
+
+Capacity period, such as per week or per month:
+
+Check: Is this a realistic fulfillment limit rather than a growth target?
+
+4. OFFER DIRECTION
+One paid product or service the funnel will support:
+
+Check: Does this describe one solution rather than a list of unrelated services?
+
+5. PRIMARY CONVERSION ACTION
+The single observable action a suitable prospect should complete:
+
+Write the action beginning with a verb, such as "Book", "Submit", "Request", or "Start".
+
+Check: Can you clearly determine whether a prospect completed this action?
+
+6. QUALIFICATION RULE
+Complete this sentence:
+
+A lead is qualified when:
+
+Check each condition used in the rule:
+[ ] Relevant role or decision-making authority
+[ ] Business or customer type
+[ ] Geographic fit
+[ ] Need or current situation
+[ ] Relevant time frame
+[ ] Another essential condition: ____________________
+
+Check: Can the same yes-or-no rule be applied consistently to every lead?
+
+PROJECT CONSISTENCY TEST
+
+Read the completed decisions as one statement:
+
+This funnel supports ____________________, in ____________________, within a capacity of ____________________. It leads suitable prospects toward ____________________ by asking them to ____________________. A lead qualifies when ____________________.
+
+Final checks:
+[ ] One business is named.
+[ ] One geographic market is defined.
+[ ] Service capacity is realistic.
+[ ] One offer direction is selected.
+[ ] One primary conversion action is observable.
+[ ] One qualification rule can be answered yes or no.
+[ ] The business can deliver the offer.
+[ ] The conversion action fits the offer.
+[ ] The qualification rule fits the offer and market.
+
+COMPLETED WORKED EXAMPLE
+
+Business: StudioFlow Web Services
+Geographic market: United States, remote service
+Service capacity: Up to 3 new website projects per month
+Offer direction: Conversion-focused website refresh for independent fitness studios
+Primary conversion action: Book a fit-assessment call
+Qualification rule: A lead is qualified when the contact is an owner or marketing decision-maker at an independent fitness studio in the United States, has an existing website, and is considering website improvements within 90 days.
+
+Verified course plan date: 2026-10-31

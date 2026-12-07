@@ -1,0 +1,77 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 11: Shape the Lead Offer and Paid Next Step
+Resource: Lead Offer Definition Worksheet
+Purpose: Define a bounded lead offer, its intended user, immediate value, qualification filter, and relevant paid next step.
+
+LEAD OFFER DEFINITION WORKSHEET
+
+1. FORMAT
+Choose one:
+[ ] Checklist — the user can inspect a situation or follow repeatable steps independently.
+[ ] Assessment — a defensible method can produce a useful diagnosis, category, or score.
+[ ] Consultation — the useful result depends on personalized judgment from the beginning.
+
+Selected format:
+Why this format fits the task:
+
+2. INTENDED USER
+Role or type of user:
+Situation they are currently in:
+Existing tool, asset, process, or condition required to use the offer:
+Who this offer is not designed for:
+
+3. IMMEDIATE VALUE
+Complete this sentence:
+After using this offer, the intended user will be able to ____________________________________.
+
+The direct result delivered by the offer:
+Outcomes that must not be promised because they depend on later implementation or other factors:
+
+4. INCLUDED SCOPE
+List the specific items, checks, questions, or steps included:
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+
+5. EXCLUDED SCOPE
+This offer does not include:
+1.
+2.
+3.
+4.
+
+6. QUALIFICATION FILTER
+The lead offer is usable when:
+
+A person should be invited toward the service only when:
+
+A person should not be encouraged toward the service when:
+
+A respectful alternative direction for an unsuitable person:
+
+7. PAID NEXT STEP
+Paid service or product name:
+Deeper job completed by the paid offer:
+Optional qualification action before the paid offer:
+
+8. BRIDGE REASON
+The lead offer helps the user:
+
+The paid next step continues that work by:
+
+9. INTERNAL OFFER DEFINITION
+For [intended user] who [relevant situation], the [offer name] is a [format] that helps them [immediate value]. It includes [bounded scope] and does not include [key exclusions]. People who [qualification filter] may proceed to [qualification action] for the paid [paid next step]. The paid step is relevant because [bridge reason].
+
+10. FINAL SCOPE CHECK
+[ ] The offer is useful even if the person does not purchase.
+[ ] The offer completes one bounded job.
+[ ] The immediate value can be delivered by the offer itself.
+[ ] The exclusions prevent an inflated promise.
+[ ] The qualification filter prevents unsuitable recommendations.
+[ ] The paid next step deepens the same job rather than changing the subject.
+[ ] The offer is small enough to produce without replacing the paid work.
+
+Verified course plan date: 2026-10-31

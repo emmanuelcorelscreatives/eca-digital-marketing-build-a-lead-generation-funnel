@@ -1,0 +1,27 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 60: Final Project: Demonstrate and Review the Funnel
+Resource: Final Funnel Review worksheet
+Purpose: Organize the seven portfolio components, controlled journey checks, record reconciliation, and improvement decision.
+
+Create three tabs in Google Sheets.
+
+Portfolio columns: Number | Component | Artifact location | Evidence or working check | Evidence type | Access for reviewer.
+1 | Audience and offer brief | | Audience, problem, offer, conversion action, qualification rule | |.
+2 | Finished lead asset | | Promised practical value and working access | |.
+3 | Landing and thank-you experience | | Tagged entry, form, success message, access or delivery recovery | |.
+4 | Content and traffic pack | | Finished content, channel artifact, tagged link, pilot limits | |.
+5 | Permission-based automation | | Permission wording, statuses, entry and exit rules | |.
+6 | Four-email sequence | | Four messages, links, schedule, test evidence | |.
+7 | Measurement and experiment pack | | Event specification, scorecard, costs, experiment report, recommendation | |.
+
+Journey test columns: Case | Test date and window | Expected behavior | Observed behavior | Form record checked | Contact status checked | Analytics event and campaign checked | Inbox or exit checked | Result | Reconciliation note.
+Confirmed: expect accepted submission; promised asset accessible or delivered; marketing only after required permission; inspect eligible follow-up.
+Unconfirmed: expect asset-access behavior promised on the page; no optional marketing sequence without required confirmation.
+Unsubscribed: expect changed marketing status and no later marketing messages during the observed window.
+Converted: expect the defined completed goal, recorded exit, and no subsequent sequence messages during the observed window.
+Use Pass, Fail, or Unresolved only after checking the relevant records. Keep personal details in private tools, not this shared sheet. Exclude these controlled cases from performance totals.
+
+Decision fields: Evidence type: Live or Simulated | Cohort and dates | Baseline version | Observed bottleneck | Supporting metric and source of truth | Proposed single change | Expected mechanism | Guardrail | Review date or stop condition | Continue, revise, or stop | Remaining functional checks.
+
+Suggested 14-day pilot schedule: Day 1, freeze the baseline and perform a tagged-link and form smoke test. Days 2–7, run the bounded channel pilot and note daily spend or effort against the cap. Day 8, reconcile page, form, contact, and analytics records; investigate missing or duplicate events. Days 9–13, continue within the cap while monitoring lead quality, permission behavior, and stop conditions. Day 14, close the defined observation window, update the scorecard, and document one continue, revise, or stop decision. Keep the pilot dates, budget, and any simulated practice data distinct from live results.
+
+Verified course plan date: 2026-10-31

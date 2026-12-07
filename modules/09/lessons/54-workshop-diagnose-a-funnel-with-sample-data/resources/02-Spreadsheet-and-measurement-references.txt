@@ -1,0 +1,7 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 54: Workshop: Diagnose a Funnel with Sample Data
+Resource: Spreadsheet and measurement references
+Purpose: Provide source grounding for the spreadsheet actions and the interpretation of sessions, media return, and attributed outcomes.
+
+Google Sheets accepts formulas entered with an equals sign. ([support.google.com](https://support.google.com/docs/answer/46977?hl=en&utm_source=openai)) Cell number formats, including percentages and currency, are available through Format → Number. ([support.google.com](https://support.google.com/docs/answer/56470?hl=En&utm_source=openai)) Google Analytics defines a session as a group of interactions within a time frame, rather than a count of distinct people. ([support.google.com](https://support.google.com/analytics/answer/12798876?hl=en-419&utm_source=openai)) Google Ads calculates conversion value per cost by dividing conversion value by ad-interaction cost; the worksheet separately labels its attributed-revenue-to-media-spend calculation. ([support.google.com](https://support.google.com/google-ads/answer/6270625?hl=en-0&utm_source=openai)) Standard attributed conversions and incremental conversions answer different questions, so attributed revenue alone does not establish that advertising caused every sale. ([support.google.com](https://support.google.com/google-ads/answer/14102450?hl=en&trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))
+
+Verified course plan date: 2026-10-31

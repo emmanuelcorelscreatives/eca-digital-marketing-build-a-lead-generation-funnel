@@ -1,0 +1,108 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 17: Write the Form, CTA and Thank-You Copy
+Resource: Capture Copy Worksheet
+Purpose: Draft and review the required form, button, confirmation, delivery, and optional marketing copy for a lead asset.
+
+CAPTURE COPY WORKSHEET
+
+REQUESTED ASSET
+Asset name:
+Immediate value:
+Primary delivery route:
+Additional delivery route, if any:
+Realistic delivery timing:
+
+FORM COPY
+Offer line:
+
+Instruction explaining what to enter and what happens after submission:
+
+Required field 1:
+Why is this field required?
+
+Required field 2, only if essential:
+Why is this field required?
+
+Optional field, if useful:
+Why is this field optional?
+
+OPTIONAL MARKETING CHOICE
+Checkbox copy:
+
+Clarifying sentence confirming whether the asset is available without ongoing marketing:
+
+BUTTON COPY
+Complete this sentence: I want to ______________________________.
+
+Final button text:
+
+CONFIRMATION COPY
+Success statement:
+
+Immediate access link or instruction:
+
+Email-delivery expectation:
+
+THANK-YOU PAGE COPY
+Heading:
+
+Primary asset-access button:
+
+First usage instruction:
+
+Delivery reminder:
+
+Optional downstream action:
+
+Optional downstream button:
+
+CAPTURE-COPY CHECK
+☐ Required information is clearly identified.
+☐ Every requested field is necessary or clearly optional.
+☐ The button names the outcome instead of using a generic label.
+☐ The asset name stays consistent throughout the experience.
+☐ Asset delivery and ongoing marketing are separate decisions.
+☐ The confirmation states that the request worked.
+☐ The confirmation explains how to access the asset.
+☐ The thank-you page puts the requested asset first.
+☐ The thank-you page gives one useful starting instruction.
+☐ Any additional action is clearly optional.
+☐ The stated delivery timing is realistic.
+
+COMPLETED EXAMPLE
+
+FORM
+Get the 12-Point Fitness Studio Website Checklist
+
+Enter the email address where you want the checklist sent. It will also open on the next page.
+
+Email address — required
+
+Optional weekly emails
+☐ Yes, send me one weekly email from Studio Growth Lab with practical website and lead-generation tips. I can unsubscribe at any time.
+
+You’ll receive the checklist whether or not you choose weekly emails.
+
+BUTTON
+Get the website checklist
+
+CONFIRMATION
+Success — your checklist is ready.
+
+Open the checklist
+
+We’ve also sent a copy to the email address you entered.
+
+THANK-YOU PAGE
+Your Fitness Studio Website Checklist is ready
+
+Open the 12-Point Fitness Studio Website Checklist
+
+Start with Section 1, then mark the first website issue you want to fix.
+
+A copy will be sent to the email address you entered. Expect it within a few minutes.
+
+If you’d like help prioritizing your fixes, book a website fit-assessment.
+
+Book a fit-assessment
+
+Verified course plan date: 2026-10-31

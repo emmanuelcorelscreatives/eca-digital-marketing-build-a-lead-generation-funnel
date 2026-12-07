@@ -1,0 +1,136 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 39: Prepare the Sender Identity
+Resource: Sender Identity Setup and Test Worksheet
+Purpose: Record the sender identity, domain setup, reply ownership, controlled inbox tests, and final pass decision.
+
+SENDER IDENTITY SETUP AND TEST WORKSHEET
+
+1. IDENTITY DECISION
+Business or brand:
+Lead offer:
+Audience:
+Name the audience is most likely to recognize:
+Recognizable sender name:
+Reason this name connects clearly to the lead offer:
+
+Recognition check
+[ ] The business or brand is visible in the sender name.
+[ ] The spelling, spacing, and capitalization are final.
+[ ] The name will remain consistent across the four-email sequence.
+[ ] The name is not a vague label such as Team unless recipients genuinely know it that way.
+
+2. REPLY PATH
+From email address:
+Domain:
+Mailbox owner or responsible person:
+Mailbox backup owner:
+Where replies will be handled:
+[ ] Directly in the From mailbox
+[ ] Mailchimp Inbox
+Expected reply-checking schedule:
+Escalation route for a sales or service question:
+
+Mailbox round-trip test
+Originating owned inbox:
+Test subject: Reply-path test
+Date and time sent:
+[ ] Message arrived in the business mailbox.
+[ ] A reply was sent from the business mailbox.
+[ ] The reply returned to the originating inbox.
+Result: PASS / FIX REQUIRED
+Notes:
+
+3. MAILCHIMP AUDIENCE DEFAULTS
+Mailchimp audience:
+Default from name:
+Default from email address:
+Date checked:
+[ ] Audience defaults saved.
+[ ] Saved values were reopened and confirmed.
+[ ] Sender name matches this worksheet exactly.
+[ ] From address matches this worksheet exactly.
+
+Existing or relevant drafts checked:
+Draft 1:
+Draft 2:
+Draft 3:
+Draft 4:
+[ ] Every relevant draft uses the approved sender name.
+[ ] Every relevant draft uses the approved From address.
+
+4. DOMAIN SETUP
+Verified address:
+Verification date:
+[ ] Verification email received.
+[ ] Domain access verified in Mailchimp.
+
+Authentication method:
+[ ] Automatic through Entri
+[ ] Manual DNS setup
+DNS provider:
+Authorized domain administrator:
+Authentication started:
+Authentication completed:
+Final Mailchimp domain status:
+[ ] Authenticated
+[ ] Authentication in progress — recheck required
+[ ] Resolve or Restart authentication — correction required
+
+Manual setup record check, if applicable
+[ ] Both CNAME records were copied from this Mailchimp account.
+[ ] The TXT record was copied from this Mailchimp account.
+[ ] No record value was copied from a tutorial or another domain.
+[ ] An authorized administrator reviewed any existing DMARC configuration.
+
+5. CONTROLLED TEST MESSAGE
+Draft or campaign name:
+From name:
+From address:
+Subject: Sender identity test
+Body: This message checks the sender name, sending address, and display in an owned inbox.
+Date and time sent:
+
+Owned inbox 1
+Mailbox provider:
+Owned test address:
+Folder or category where the message arrived:
+Displayed sender name:
+Expanded From address and domain:
+[ ] Sender name is correct.
+[ ] From address and domain are correct.
+[ ] Subject is correct.
+[ ] Body is intact.
+Result: PASS / FIX REQUIRED
+Notes:
+
+Owned inbox 2
+Mailbox provider:
+Owned test address:
+Folder or category where the message arrived:
+Displayed sender name:
+Expanded From address and domain:
+[ ] Sender name is correct.
+[ ] From address and domain are correct.
+[ ] Subject is correct.
+[ ] Body is intact.
+Result: PASS / FIX REQUIRED
+Notes:
+
+6. FINAL PASS DECISION
+[ ] Recognizable sender name selected.
+[ ] Monitored From mailbox confirmed.
+[ ] Mailbox round trip completed.
+[ ] Audience defaults checked.
+[ ] Relevant drafts checked.
+[ ] Domain verified.
+[ ] Domain displays Authenticated.
+[ ] Owned inbox 1 inspected.
+[ ] Owned inbox 2 inspected.
+[ ] Reply-management route documented.
+
+Overall result: PASS / FIX REQUIRED
+Required correction:
+Correction owner:
+Retest date:
+Final approval date:
+
+Verified course plan date: 2026-10-31

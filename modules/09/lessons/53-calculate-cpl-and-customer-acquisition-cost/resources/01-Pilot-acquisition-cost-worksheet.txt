@@ -1,0 +1,24 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 53: Calculate CPL and Customer Acquisition Cost
+Resource: Pilot acquisition cost worksheet
+Purpose: Recreate the demonstrated Google Sheets inputs, formulas, cost labels, and allocation notes.
+
+Enter the following in columns A and B of a blank Google Sheets sheet. Monetary results assume currency formatting.
+A1: Pilot cohort | B1: April 1–30, 2026; outcomes through June 30, 2026
+A2: Accepted leads | B2: 120
+A3: Qualified leads | B3: 24
+A4: Customers | B4: 6
+A5: Media spend | B5: 2400
+A6: Labor hours | B6: 15
+A7: Hourly labor cost | B7: 60
+A8: Allocated software | B8: 300
+A9: Labor cost | B9: =B6*B7
+A10: Fully loaded cost | B10: =SUM(B5,B8,B9)
+A12: Media-only CPL | B12: =IF(B2=0,"",B5/B2)
+A13: Fully loaded CPL | B13: =IF(B2=0,"",B10/B2)
+A14: Fully loaded cost per qualified lead | B14: =IF(B3=0,"",B10/B3)
+A15: Fully loaded customer acquisition cost | B15: =IF(B4=0,"",B10/B4)
+A17: Software allocation basis | B17: Half of a $600 shared tool cost over the cohort follow-up window
+A18: Labor basis | B18: 15 hours of attributed work through June 30 at $60 per hour
+Expected practice results: labor cost $900; fully loaded cost $3,600; media-only CPL $20; fully loaded CPL $30; fully loaded cost per qualified lead $150; fully loaded customer acquisition cost $600. Keep the lead cohort, outcome cutoff, and expense allocation basis with any copy of these figures.
+
+Verified course plan date: 2026-10-31

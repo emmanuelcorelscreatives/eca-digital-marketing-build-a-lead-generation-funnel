@@ -1,0 +1,65 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 36: Workshop: Prepare a Launch-Ready Pilot
+Resource: One-channel pilot pack worksheet
+Purpose: Copyable structure for assembling the four-sheet pilot and separating a real release from a rehearsal. Google Sheets and campaign-link conventions are grounded in official product guidance. ([support.google.com](https://support.google.com/docs/answer/6000292?hl=en&utm_source=openai))
+
+Create four tabs: Pilot, Distribution, Calendar, Tracking.
+
+PILOT
+Audience: [one audience]
+Offer: [one specific lead offer]
+Route: [one chosen channel and placement]
+Why this route: [audience-based reason]
+Primary action: [one landing-page action]
+Pilot question: [what relevant visits and accepted requests would help you learn]
+Destination: [your approved landing-page URL]
+Source: [one consistent source value]
+Medium: [one consistent medium value]
+Campaign: [one consistent campaign value]
+Tagged link: [your destination with utm_source, utm_medium, and utm_campaign appended]
+Link status: [pending / checked / fix needed]
+
+DISTRIBUTION
+Complete channel artifact: [paste the exact post, message, or placement copy]
+Link used in artifact: [paste the identical tagged link]
+Account or placement authorization: [confirmed / pending]
+Source-to-page promise: [matched / fix needed / pending]
+Publication status: [unpublished / authorized and scheduled / published]
+
+CALENDAR
+Preparation allowance: [minutes]
+Cash ceiling: [amount]
+Labor ceiling: [minutes]
+Daily effort or spend ceiling: [amount and unit]
+Pilot dates: [start and end dates]
+Release decision: [date, person responsible, and prerequisites]
+Review points: [dates]
+Pause or stop conditions: [limits reached; broken destination; mismatched message; lost authorization]
+Use one row per pilot day: Date | Planned action | Review point | Maximum cash | Maximum minutes | Release status.
+
+TRACKING
+Date | Run type | Placement | Tagged link | Check or evidence | Visits | Accepted submissions | Qualified leads | Cash spent | Minutes used | Notes
+Use DRY RUN for rehearsals. Leave an outcome blank if it was not observed; do not enter zero as a substitute. Keep actual pilot activity in separately identified rows. For each reported figure, note the tool or record used.
+
+BEFORE RELEASE
+[ ] One audience, one route, and one primary action agree across the pack.
+[ ] The distribution asset matches the landing-page offer.
+[ ] The tagged link uses the actual approved destination and consistent labels.
+[ ] The opened destination, address after redirects, and page promise have been checked.
+[ ] The authorized placement has been inspected without treating a draft as published.
+[ ] Dates, review points, stop conditions, cash ceiling, and labor ceiling are written down.
+[ ] A dry-run row records only checks that actually happened.
+
+FICTIONAL EXAMPLE INPUTS
+Audience: Fitness-studio owners seeking more suitable website inquiries.
+Offer: Fitness-studio website checklist.
+Route: One organic LinkedIn post.
+Primary action: Request the checklist.
+Source: linkedin
+Medium: organic_social
+Campaign: studio_checklist_pilot
+Sample dates: 2026-11-02 through 2026-11-06.
+Cash ceiling: $0. Preparation: 30 minutes. Five daily allowances: 20 minutes each. Labor ceiling: 130 minutes.
+Sample address for examining link structure only, not a working checklist page: https://example.com/fitness-studio-checklist?utm_source=linkedin&utm_medium=organic_social&utm_campaign=studio_checklist_pilot
+Replace that sample address with your own approved landing-page address before testing or distribution.
+
+Verified course plan date: 2026-10-31

@@ -1,0 +1,32 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 57: Run a Fair Comparison
+Resource: Fair comparison plan
+Purpose: A reusable two-column plan for selecting and documenting a funnel comparison.
+
+Copy the two tab-separated columns into a spreadsheet. Replace the worked-example entries with your own decisions before running a comparison.
+
+Field	Worked example / your decision
+Change	Button label only
+Eligible visitors	First eligible visitors to the checklist landing page during the test; exclude owned test visits
+Method	Concurrent randomized visitor split, if supported
+Assignment	Assign on first exposure; aim for 50/50; keep returning visitors on their assigned version
+Versions	Control: Get the checklist | Variant: Send me the checklist | Same form and delivery
+Primary measure	Accepted checklist submissions / eligible assigned visitors; check lead quality separately
+Timing	2026-11-02 00:00 to 2026-11-16 00:00, site reporting time zone; review after close
+Prelaunch checks	Preview both versions; test both forms; verify version-to-submission link; exclude test visits; check return assignment
+Fallback if no visitor split	Before and after: fixed original period, then fixed variant period; match weekday coverage; record both ranges
+Limitations	Low traffic; cross-device returns; changing source mix; tracking gaps. Fallback also confounds time with version.
+
+Blank copy:
+Field	Your decision
+Change	
+Eligible visitors	
+Method	
+Assignment	
+Versions	
+Primary measure	
+Timing	
+Prelaunch checks	
+Fallback if no visitor split	
+Limitations	
+
+Verified course plan date: 2026-10-31

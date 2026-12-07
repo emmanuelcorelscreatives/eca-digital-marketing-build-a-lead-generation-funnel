@@ -1,0 +1,127 @@
+Digital Marketing: Build a Lead-Generation Funnel — Lesson 28: Create a Content Brief
+Resource: Content Brief Worksheet
+Purpose: A reusable template and worked example for defining the reader task, angle, format, outline, examples, evidence requirements and CTA before drafting.
+
+CONTENT BRIEF WORKSHEET
+
+Project or business:
+
+Selected intent cluster:
+
+1. READER TASK
+Write one observable outcome. Complete this sentence:
+After reading, [specific reader] can [specific action] within [useful limit or situation].
+
+Reader task:
+
+2. ANGLE
+What specific approach will help the reader complete the task?
+
+Angle:
+
+What related subjects are outside this asset’s scope?
+
+Exclude:
+
+3. FORMAT
+Choose one format because it fits the reader’s task.
+
+Selected format: Article / Guide / Comparison / Other
+
+Why this format fits:
+
+4. OUTLINE
+List the questions or decisions the reader must resolve in a logical order.
+
+1.
+2.
+3.
+4.
+5.
+
+5. EXAMPLES
+Name the examples, demonstrations, screenshots, scenarios or comparisons that will make the content practical.
+
+Example 1:
+Example 2:
+Example 3:
+
+6. EVIDENCE REQUIREMENTS
+For each factual section, state what support is required before drafting.
+
+Claim or section:
+Required evidence:
+Preferred source type:
+Owner or person responsible for obtaining it:
+Verification status:
+
+Repeat this block for every factual section.
+
+7. CTA
+Primary CTA:
+
+Destination:
+
+How it continues the reader’s task:
+
+Planned placement:
+
+ALIGNMENT CHECK
+[ ] The reader is specific.
+[ ] The task describes an observable outcome.
+[ ] The angle narrows the topic.
+[ ] The format fits the task.
+[ ] Every outline section advances the task.
+[ ] Examples are assigned rather than vaguely requested.
+[ ] Factual claims have defined evidence requirements.
+[ ] The CTA offers a relevant next action.
+[ ] Unrelated topics have been removed.
+
+WORKED EXAMPLE
+
+Selected intent cluster:
+fitness studio website lead generation
+
+Reader task:
+After reading, an independent fitness-studio owner can audit the path from website visit to consultation request and choose one improvement to make this week.
+
+Angle:
+A practical three-part conversion-path audit for studio owners who already receive some website traffic but need more qualified consultation requests.
+
+Exclude:
+Social media tactics, paid-ad setup and full website redesign.
+
+Format:
+Step-by-step guide with a three-part audit, a simple worksheet and one priority action at the end.
+
+Outline:
+1. What action should the website ask a visitor to take?
+2. Does the lead offer match the visitor’s reason for arriving?
+3. Where can the form, delivery or follow-up create friction?
+4. How can the reader review those three areas?
+5. Which single change should the reader prioritize this week?
+
+Examples:
+1. A generic “Learn more” button compared with a button that names the checklist.
+2. A page promising a quick checklist while its form asks unrelated project questions.
+3. A confirmation screen with clear asset access and a recovery route.
+
+Evidence requirements:
+1. Use the business’s own analytics for statements about visits and accepted submissions, with the date range labeled.
+2. Use permissioned screenshots or clearly labeled mockups for page examples.
+3. Use a primary or official source for technical and platform claims.
+4. Record the source for every factual claim and verify it before drafting.
+
+CTA:
+Get the Fitness Studio Website Lead Checklist.
+
+Destination:
+Checklist landing page.
+
+Connection:
+The guide helps the reader identify conversion-path friction; the checklist helps the reader complete the same audit on their own website.
+
+Primary placement:
+After the audit.
+
+Verified course plan date: 2026-10-31
