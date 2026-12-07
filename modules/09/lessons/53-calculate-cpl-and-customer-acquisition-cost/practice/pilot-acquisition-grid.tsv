@@ -1,0 +1,20 @@
+Pilot cohort	April 1–30, 2026; outcomes through June 30, 2026
+Accepted leads	120
+Qualified leads	24
+Customers	6
+Media spend	2400
+Labor hours	15
+Hourly labor cost	60
+Allocated software	300
+Labor cost	=IF(AND(ISNUMBER(B6),B6>=0,ISNUMBER(B7),B7>=0),B6*B7,"")
+Specified acquisition cost	=IF(AND(ISNUMBER(B5),B5>=0,ISNUMBER(B8),B8>=0,ISNUMBER(B9)),SUM(B5,B8,B9),"")
+
+Media-only CPL	=IF(AND(ISNUMBER(B5),ISNUMBER(B2)),IF(AND(B5>=0,B2>0,B2=INT(B2)),B5/B2,""),"")
+Specified cost per accepted lead	=IF(AND(ISNUMBER(B10),ISNUMBER(B2)),IF(AND(B10>=0,B2>0,B2=INT(B2)),B10/B2,""),"")
+Specified cost per qualified lead	=IF(AND(ISNUMBER(B10),ISNUMBER(B3)),IF(AND(B10>=0,B3>0,B3=INT(B3)),B10/B3,""),"")
+Specified cost per customer	=IF(AND(ISNUMBER(B10),ISNUMBER(B4)),IF(AND(B10>=0,B4>0,B4=INT(B4)),B10/B4,""),"")
+
+Software allocation basis	Half of a $600 shared tool cost over the cohort follow-up window
+Labor basis	15 attributed hours through June 30 at $60 per hour
+Evidence	Synthetic; not a live cohort, spend record or complete business cost
+Counting rule	120 distinct accepted leads; 24 qualified; 6 first-paid customers in that same cohort (classroom assumption)

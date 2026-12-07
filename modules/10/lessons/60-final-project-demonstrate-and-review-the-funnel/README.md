@@ -10,9 +10,11 @@ Demonstrate a functioning tagged-click-to-follow-up journey and submit all seven
 
 - [Final Funnel Review worksheet](resources/01-Final-Funnel-Review-worksheet.txt) — Organize the seven portfolio components, controlled journey checks, record reconciliation, and improvement decision.
 
+[Offline handover example](../../../../EXAMPLE-CONTEXT.md#offline-handover-example) — show the five-check local journey and record which live milestones remain unmeasured.
+
 ## Check your understanding
 
-You have completed and reviewed a working lead-generation funnel whose recommendation follows from measured or clearly labeled simulated evidence.
+For a full project, verify the working journey and all seven components before marking completion. On the offline route, label the local functional checks and synthetic arithmetic separately, and list unmeasured live milestones rather than claiming delivery or customer outcomes.
 
 ## Next lesson
 

@@ -2,6 +2,12 @@
 
 [Open the worked workbook](funnel-cost-scenarios.xlsx) or follow the [original exercise](../resources/01-Synthetic-funnel-scorecard.txt) in a private practice spreadsheet. The XLSX reproduces the supplied fictional arithmetic; it does not need a campaign account, analytics tag, inbox or live data.
 
+## Start fresh after lesson 53
+
+This is a separate dataset, not the lesson 53 pilot. Start a blank sheet with this lesson's original 29-row block. Lesson 53's labor formula B9 becomes customer count here; B10 is media spend, B12 is revenue per customer, and B13 is media + labor. Do not carry forward its $300 software or either of its formula routes.
+
+The narrated workshop starts with baseline B only, then copies B1:B29 to C1, D1 and E1. The worked XLSX already contains the completed four columns: use it as a reference, not as an unmodified starting screen. Source rows, formulas and scenario changes are preserved; its Readme tab and display formatting are companion additions.
+
 ## Rebuild first, then compare
 
 1. Duplicate the baseline column three times, including its formulas. In the copies, change only the stated variable: customers3→1, labor$600→$1,200, or duplicate submissions0→6. Do not apply the three changes to one column.

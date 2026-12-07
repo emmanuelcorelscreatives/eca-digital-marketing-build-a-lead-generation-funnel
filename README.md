@@ -6,7 +6,7 @@ Go from a customer problem to a working, measurable lead-generation funnel in th
 
 ## Using these materials
 
-Work through the modules in order. Each lesson page identifies its objective and supplied resources. Read setup instructions in each resource before running commands; examples can be lesson-specific rather than parts of one runnable application. Use an isolated practice environment and synthetic data, not production credentials or systems. Cloud and hosted-service exercises may incur charges; review prerequisites and cleanup instructions first.
+Work through the modules in order. Each lesson page identifies its objective and supplied resources. Read setup instructions in each resource before running commands; examples can be lesson-specific rather than parts of one runnable application. Use an isolated practice environment and synthetic data, not production credentials or systems. The offline route below needs no platform account, ad spend or campaign launch. Treat references to hosted tools as design context on this route.
 
 Expected results in exercises are expectations, not a claim that a test was executed on your machine. Retain your observations and compare them with the stated checks.
 Read [Keep one funnel promise](EXAMPLE-CONTEXT.md) before combining the twelve-, seven- and five-check examples.
@@ -106,3 +106,5 @@ Read [Keep one funnel promise](EXAMPLE-CONTEXT.md) before combining the twelve-,
 ## Optional runnable practice
 
 [Local Studio Fit form and five-item checklist](practice/studio-fit/README.md) — newly authored, no email or external integrations; source-specific worksheets and real platform acceptance remain separate.
+
+[Offline acquisition cost workbook and course arithmetic check](modules/09/lessons/53-calculate-cpl-and-customer-acquisition-cost/practice/README.md) — work lesson 53, then verify the four supplied workbook baselines.

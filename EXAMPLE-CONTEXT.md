@@ -28,9 +28,31 @@ UTM campaign or proof of consent. A request, confirmation, qualification,
 booking and paid customer are distinct observations.
 
 - [Weekly cohorts](modules/09/lessons/52-build-the-weekly-scorecard/practice/README.md): use matching denominators and observation windows; blank is not measured zero.
+- [Pilot acquisition costs](modules/09/lessons/53-calculate-cpl-and-customer-acquisition-cost/practice/README.md): follow the source manual first, then optionally try the guarded extension; 120 distinct accepted leads in this fixture, $2,400 media + $900 labor + $300 software; separate from both local HTTP attempts and lesson 54.
 - [Acquisition scenarios](modules/09/lessons/54-workshop-diagnose-a-funnel-with-sample-data/practice/README.md): the stated media/labor scope is not all costs and attributed revenue does not prove incrementality.
 - [Comparison](modules/10/lessons/58-interpret-results-without-overclaiming/practice/README.md): the supplied session totals are not evidence of independent assigned visitors; keep inference off unless its assumptions are supported.
 
 Record the version and evidence type (synthetic, controlled functional check,
 or observed pilot) beside each outcome. Do not put real contacts or account
 credentials in the shared portfolio.
+
+## Offline handover example
+
+Use the five-check Studio Fit route if you want to complete the controlled
+practice without any account or spending. Record the exact offer title, the
+local URL, the immediate-access promise and the case results. The shipped
+HTTP check makes three accepted submissions of the same fictional address;
+they are three attempts, not three distinct leads. It also rejects four
+invalid attempts and does not increment on access-page refresh. Do not divide
+three by the total test cases to claim any conversion rate: those cases were
+scripted, not acquisition traffic.
+
+For the lesson 60 review, show the five accessible checks and the local form
+as controlled functional evidence. Use the separate consent cases and
+worksheet fixtures as simulations. Leave contact confirmation, email
+sequence delivery, booking, customer payment, acquisition data and paid-pilot
+results **not measured** for the local route. Choose a single next usability
+change to test (for example, make the immediate-access route more prominent),
+and record keyboard access and no duplicate acceptance on refresh as guardrails.
+That is an offline review plan, not proof of a winning variant or a completed
+live portfolio.

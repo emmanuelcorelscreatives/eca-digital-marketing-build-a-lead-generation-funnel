@@ -1,0 +1,18 @@
+Pilot cohort	April 1–30, 2026; outcomes through June 30, 2026
+Accepted leads	120
+Qualified leads	24
+Customers	6
+Media spend	2400
+Labor hours	15
+Hourly labor cost	60
+Allocated software	300
+Labor cost	=B6*B7
+Fully loaded cost	=SUM(B5,B8,B9)
+
+Media-only CPL	=IF(B2=0,"",B5/B2)
+Fully loaded CPL	=IF(B2=0,"",B10/B2)
+Fully loaded cost per qualified lead	=IF(B3=0,"",B10/B3)
+Fully loaded customer acquisition cost	=IF(B4=0,"",B10/B4)
+
+Software allocation basis	Half of a $600 shared tool cost over the cohort follow-up window
+Labor basis	15 hours of attributed work through June 30 at $60 per hour

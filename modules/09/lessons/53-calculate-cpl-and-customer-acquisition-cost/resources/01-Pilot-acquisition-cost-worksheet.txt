@@ -22,3 +22,5 @@ A18: Labor basis | B18: 15 hours of attributed work through June 30 at $60 per h
 Expected practice results: labor cost $900; fully loaded cost $3,600; media-only CPL $20; fully loaded CPL $30; fully loaded cost per qualified lead $150; fully loaded customer acquisition cost $600. Keep the lead cohort, outcome cutoff, and expense allocation basis with any copy of these figures.
 
 Verified course plan date: 2026-10-31
+
+Companion routes (new practice, not a change to the narrated formulas): Follow the source manual build above or paste practice/source-manual-grid.tsv into A1 of a blank local sheet. The SourceManual tab of practice/pilot-acquisition-cost.xlsx uses the same rows, labels and formulas as the narration. The GuardedExtension tab and practice/pilot-acquisition-grid.tsv are optional follow-on work only: their longer formulas and specified-cost labels are not what the narrator types. Both routes return the stated results for the complete supplied inputs. Source manual formulas assume complete valid inputs; blanks are not safely treated as unknown costs. See practice/README.md before testing missing inputs or proceeding to lesson 54.
