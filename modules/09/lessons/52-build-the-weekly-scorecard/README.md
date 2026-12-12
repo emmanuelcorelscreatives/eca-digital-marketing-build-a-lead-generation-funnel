@@ -8,13 +8,13 @@ Build visible formulas for visit-to-lead, confirmation, lead-to-qualified and qu
 
 ## Materials
 
-- [Weekly Funnel Scorecard Worksheet](resources/01-Weekly-Funnel-Scorecard-Worksheet.txt) — Provides paste-ready cohort data, visible formulas, metric definitions, and a weekly alignment checklist for reproducing the demonstrated scorecard.
-
-- [Worked XLSX and missing-outcome challenges](practice/README.md) — Uses original counts and corrected blank-versus-zero formulas.
+- [Source manual and guarded extension guide](practice/README.md) — Start with the narrated cells and formulas; compare the optional guarded workbook afterward.
+- [Source manual grid](practice/source-manual-scorecard-grid.tsv) and [completed source manual workbook](practice/source-manual-scorecard.xlsx) — The original complete fictional scorecard, including the narrated math. The XLSX also shows the fictional October 31 maturity example; no observed learner date is prefilled.
+- [Previously supplied worksheet](resources/01-Weekly-Funnel-Scorecard-Worksheet.txt) and [guarded workbook](practice/weekly-funnel-scorecard.xlsx) — Unchanged guarded extension for missing-outcome exercises, not the formula text typed in the narration.
 
 ## Check your understanding
 
-Your scorecard now produces reproducible conversion rates from compatible funnel stages and time periods.
+Reproduce the supplied rates, then explain why the manual formulas require complete counts and why October 31 is an illustrative as-of date. For your own data, verify compatible cohorts, windows and source records before reporting results.
 
 ## Next lesson
 

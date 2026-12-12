@@ -1,0 +1,5 @@
+Cohort Start	Cohort End	Visits	Accepted Leads	Confirmed by Day 7	Qualified by Day 14	Customers by Day 30	Visit-to-Lead Rate	Confirmation Rate	Lead-to-Qualified Rate	Qualified-to-Customer Rate
+8/31/2026	9/6/2026	800	80	56	20	5	=IF(C2=0,"",D2/C2)	=IF(D2=0,"",E2/D2)	=IF(D2=0,"",F2/D2)	=IF(F2=0,"",G2/F2)
+9/7/2026	9/13/2026	1000	90	63	27	6	=IF(C3=0,"",D3/C3)	=IF(D3=0,"",E3/D3)	=IF(D3=0,"",F3/D3)	=IF(F3=0,"",G3/F3)
+9/14/2026	9/20/2026	900	108	81	24	8	=IF(C4=0,"",D4/C4)	=IF(D4=0,"",E4/D4)	=IF(D4=0,"",F4/D4)	=IF(F4=0,"",G4/F4)
+Combined		=SUM(C2:C4)	=SUM(D2:D4)	=SUM(E2:E4)	=SUM(F2:F4)	=SUM(G2:G4)	=IF(SUM(C2:C4)=0,"",SUM(D2:D4)/SUM(C2:C4))	=IF(SUM(D2:D4)=0,"",SUM(E2:E4)/SUM(D2:D4))	=IF(SUM(D2:D4)=0,"",SUM(F2:F4)/SUM(D2:D4))	=IF(SUM(F2:F4)=0,"",SUM(G2:G4)/SUM(F2:F4))

@@ -108,3 +108,7 @@ Read [Keep one funnel promise](EXAMPLE-CONTEXT.md) before combining the twelve-,
 [Local Studio Fit form and five-item checklist](practice/studio-fit/README.md) — newly authored, no email or external integrations; source-specific worksheets and real platform acceptance remain separate.
 
 [Offline acquisition cost workbook and course arithmetic check](modules/09/lessons/53-calculate-cpl-and-customer-acquisition-cost/practice/README.md) — work lesson 53, then verify the four supplied workbook baselines.
+
+## Complete integrated offline companion
+
+[StudioFlow package](practice/studioflow/package.md) supplies NEW scene-specific missing assets plus a single seven-point project, completed three-part content guide, input/state fixtures, four-message solution and explicit required integration contract. Hosted capture, sending, account access and actual business evidence are still required for the corresponding source objectives; the local model does not falsely certify them.

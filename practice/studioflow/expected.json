@@ -1,0 +1,61 @@
+{
+  "accepted_attempts": 2,
+  "unique_contacts": 1,
+  "event_ids": [
+    "R1",
+    "R2"
+  ],
+  "days": {
+    "confirmed": [
+      0,
+      2,
+      4,
+      7
+    ],
+    "unconfirmed": [],
+    "declined": [],
+    "unsubscribe": [
+      0
+    ],
+    "booked": [
+      0,
+      2
+    ],
+    "unknown-booking": [],
+    "wrong-source": [],
+    "hard-bounce": [
+      0
+    ],
+    "duplicate-confirmation": [],
+    "request-only": [
+      0,
+      2,
+      4,
+      7
+    ],
+    "unknown-unsubscribe": [],
+    "missing-version": [],
+    "missing-confirm-time": [],
+    "revoked": [
+      0,
+      2
+    ],
+    "inconsistent-booking": [],
+    "already-booked": []
+  },
+  "labor_minutes": 130,
+  "cash": 0,
+  "asset_statuses": [
+    "Clear",
+    "Unclear",
+    "Clear",
+    "Missing",
+    "Clear",
+    "Unclear",
+    "Missing"
+  ],
+  "first_fix": {
+    "item": 4,
+    "action": "Label and explain required fields before asking for the trial request."
+  }
+}

@@ -56,3 +56,7 @@ change to test (for example, make the immediate-access route more prominent),
 and record keyboard access and no duplicate acceptance on refresh as guardrails.
 That is an offline review plan, not proof of a winning variant or a completed
 live portfolio.
+
+## Newly supplied full material routes
+
+[Source demonstration assets](practice/studioflow/source-assets.md) now supply explicitly NEW complete 12-point conceptual/trial-booking and 10-point layout/message-match checklists and the lesson15/16 preview exercises. They are not recovered original assets or changes to the saved narration. [The integrated package](practice/studioflow/package.md) fixes one seven-point title/sender/cadence/access route across page, guide, messages and fixture records. [Research/content](practice/studioflow/research-content.md) includes source-specific query/brief transitions and a completed guide/worksheet; [required integration contract](practice/studioflow/integration-contract.md) maps the independent platforms, fields, opt-in, booking and accepted-event requirements without claiming those connections run. Original five-point route and all source worksheets remain intact.

@@ -10,6 +10,15 @@ Verify access to a page builder, suitable email tool, analytics tool, spreadshee
 
 - [Minimum Workspace Readiness Checklist](resources/01-Minimum-Workspace-Readiness-Checklist.txt) — Record verified tool capabilities, account permissions, owners and blockers before funnel construction begins.
 
+## New integrated practice and source alignment
+
+[Complete StudioFlow package](../../../../practice/studioflow/package.md) supplies
+setup, actual assets, input fixtures, exercises, worked solutions and expected
+results. [This lesson's route and evidence requirements](../../../../practice/studioflow/integration-contract.md)
+connect the saved source demonstration to the complete local project. This is
+**NEW synthetic material**, not recovered source output or evidence that a hosted
+implementation is complete. Original resources and narration are unchanged.
+
 ## Check your understanding
 
 You have confirmed that your tools can support capture, delivery, permission records, automation, testing and measurement.

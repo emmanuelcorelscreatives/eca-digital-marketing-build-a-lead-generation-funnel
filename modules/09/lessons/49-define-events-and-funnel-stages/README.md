@@ -10,6 +10,15 @@ Create an event specification for page visits, accepted submissions, confirmed s
 
 - [Funnel Event Specification Worksheet](resources/01-Funnel-Event-Specification-Worksheet.txt) — Provides a reusable event-definition template and the completed worked example for the six required funnel milestones.
 
+## New integrated practice and source alignment
+
+[Complete StudioFlow package](../../../../practice/studioflow/package.md) supplies
+setup, actual assets, input fixtures, exercises, worked solutions and expected
+results. [This lesson's route and evidence requirements](../../../../practice/studioflow/integration-contract.md)
+connect the saved source demonstration to the complete local project. This is
+**NEW synthetic material**, not recovered source output or evidence that a hosted
+implementation is complete. Original resources and narration are unchanged.
+
 ## Check your understanding
 
 Your measurement plan now distinguishes visits, leads, subscribers, qualified opportunities, calls and customers.

@@ -12,6 +12,15 @@ Demonstrate a functioning tagged-click-to-follow-up journey and submit all seven
 
 [Offline handover example](../../../../EXAMPLE-CONTEXT.md#offline-handover-example) — show the five-check local journey and record which live milestones remain unmeasured.
 
+## New integrated practice and source alignment
+
+[Complete StudioFlow package](../../../../practice/studioflow/package.md) supplies
+setup, actual assets, input fixtures, exercises, worked solutions and expected
+results. [This lesson's route and evidence requirements](../../../../practice/studioflow/integration-contract.md)
+connect the saved source demonstration to the complete local project. This is
+**NEW synthetic material**, not recovered source output or evidence that a hosted
+implementation is complete. Original resources and narration are unchanged.
+
 ## Check your understanding
 
 For a full project, verify the working journey and all seven components before marking completion. On the offline route, label the local functional checks and synthetic arithmetic separately, and list unmeasured live milestones rather than claiming delivery or customer outcomes.

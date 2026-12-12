@@ -1,0 +1,437 @@
+{
+  "provenance": "NEW synthetic fixtures, not actual records",
+  "source_cards": {
+    "text": 6,
+    "video": 2,
+    "forum": 2
+  },
+  "requests": [
+    {
+      "accepted_id": "R1",
+      "contact_id": "T01",
+      "accepted": true,
+      "valid": true,
+      "form_source": "fitness_checklist_page"
+    },
+    {
+      "accepted_id": "R1",
+      "contact_id": "T01",
+      "accepted": true,
+      "valid": true,
+      "form_source": "fitness_checklist_page"
+    },
+    {
+      "accepted_id": "R2",
+      "contact_id": "T01",
+      "accepted": true,
+      "valid": true,
+      "form_source": "fitness_checklist_page"
+    },
+    {
+      "accepted_id": null,
+      "contact_id": "T02",
+      "accepted": false,
+      "valid": false,
+      "form_source": "fitness_checklist_page"
+    },
+    {
+      "accepted_id": null,
+      "contact_id": null,
+      "accepted": false,
+      "valid": true,
+      "form_source": "fitness_checklist_page"
+    }
+  ],
+  "cases": [
+    {
+      "name": "confirmed",
+      "contact": {
+        "accepted": true,
+        "contact_id": "T01",
+        "form_source": "fitness_checklist_page",
+        "marketing_choice": true,
+        "permission_status": "confirmed",
+        "wording_version": "studioflow-four-tips-v1",
+        "confirmed_at": "2026-11-02T09:00:00Z",
+        "unsubscribed": false,
+        "delivery_eligible": true,
+        "booking_state": "none",
+        "assessment_booked_at": null,
+        "prior_enrollment": false
+      },
+      "changes": [],
+      "expected_days": [
+        0,
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "name": "unconfirmed",
+      "contact": {
+        "accepted": true,
+        "contact_id": "T01",
+        "form_source": "fitness_checklist_page",
+        "marketing_choice": true,
+        "permission_status": "pending",
+        "wording_version": "studioflow-four-tips-v1",
+        "confirmed_at": null,
+        "unsubscribed": false,
+        "delivery_eligible": true,
+        "booking_state": "none",
+        "assessment_booked_at": null,
+        "prior_enrollment": false
+      },
+      "changes": [],
+      "expected_days": []
+    },
+    {
+      "name": "declined",
+      "contact": {
+        "accepted": true,
+        "contact_id": "T01",
+        "form_source": "fitness_checklist_page",
+        "marketing_choice": false,
+        "permission_status": "not_requested",
+        "wording_version": "studioflow-four-tips-v1",
+        "confirmed_at": null,
+        "unsubscribed": false,
+        "delivery_eligible": true,
+        "booking_state": "none",
+        "assessment_booked_at": null,
+        "prior_enrollment": false
+      },
+      "changes": [],
+      "expected_days": []
+    },
+    {
+      "name": "unsubscribe",
+      "contact": {
+        "accepted": true,
+        "contact_id": "T01",
+        "form_source": "fitness_checklist_page",
+        "marketing_choice": true,
+        "permission_status": "confirmed",
+        "wording_version": "studioflow-four-tips-v1",
+        "confirmed_at": "2026-11-02T09:00:00Z",
+        "unsubscribed": false,
+        "delivery_eligible": true,
+        "booking_state": "none",
+        "assessment_booked_at": null,
+        "prior_enrollment": false
+      },
+      "changes": [
+        {
+          "day": 1,
+          "unsubscribed": true
+        }
+      ],
+      "expected_days": [
+        0
+      ]
+    },
+    {
+      "name": "booked",
+      "contact": {
+        "accepted": true,
+        "contact_id": "T01",
+        "form_source": "fitness_checklist_page",
+        "marketing_choice": true,
+        "permission_status": "confirmed",
+        "wording_version": "studioflow-four-tips-v1",
+        "confirmed_at": "2026-11-02T09:00:00Z",
+        "unsubscribed": false,
+        "delivery_eligible": true,
+        "booking_state": "none",
+        "assessment_booked_at": null,
+        "prior_enrollment": false
+      },
+      "changes": [
+        {
+          "day": 3,
+          "booking_state": "booked",
+          "assessment_booked_at": "2026-11-05T09:00:00Z"
+        }
+      ],
+      "expected_days": [
+        0,
+        2
+      ]
+    },
+    {
+      "name": "unknown-booking",
+      "contact": {
+        "accepted": true,
+        "contact_id": "T01",
+        "form_source": "fitness_checklist_page",
+        "marketing_choice": true,
+        "permission_status": "confirmed",
+        "wording_version": "studioflow-four-tips-v1",
+        "confirmed_at": "2026-11-02T09:00:00Z",
+        "unsubscribed": false,
+        "delivery_eligible": true,
+        "booking_state": null,
+        "assessment_booked_at": null,
+        "prior_enrollment": false
+      },
+      "changes": [],
+      "expected_days": []
+    },
+    {
+      "name": "wrong-source",
+      "contact": {
+        "accepted": true,
+        "contact_id": "T01",
+        "form_source": "other",
+        "marketing_choice": true,
+        "permission_status": "confirmed",
+        "wording_version": "studioflow-four-tips-v1",
+        "confirmed_at": "2026-11-02T09:00:00Z",
+        "unsubscribed": false,
+        "delivery_eligible": true,
+        "booking_state": "none",
+        "assessment_booked_at": null,
+        "prior_enrollment": false
+      },
+      "changes": [],
+      "expected_days": []
+    },
+    {
+      "name": "hard-bounce",
+      "contact": {
+        "accepted": true,
+        "contact_id": "T01",
+        "form_source": "fitness_checklist_page",
+        "marketing_choice": true,
+        "permission_status": "confirmed",
+        "wording_version": "studioflow-four-tips-v1",
+        "confirmed_at": "2026-11-02T09:00:00Z",
+        "unsubscribed": false,
+        "delivery_eligible": true,
+        "booking_state": "none",
+        "assessment_booked_at": null,
+        "prior_enrollment": false
+      },
+      "changes": [
+        {
+          "day": 1,
+          "delivery_eligible": false
+        }
+      ],
+      "expected_days": [
+        0
+      ]
+    },
+    {
+      "name": "duplicate-confirmation",
+      "contact": {
+        "accepted": true,
+        "contact_id": "T01",
+        "form_source": "fitness_checklist_page",
+        "marketing_choice": true,
+        "permission_status": "confirmed",
+        "wording_version": "studioflow-four-tips-v1",
+        "confirmed_at": "2026-11-02T09:00:00Z",
+        "unsubscribed": false,
+        "delivery_eligible": true,
+        "booking_state": "none",
+        "assessment_booked_at": null,
+        "prior_enrollment": true
+      },
+      "changes": [],
+      "expected_days": []
+    },
+    {
+      "name": "request-only",
+      "contact": {
+        "accepted": true,
+        "contact_id": "T01",
+        "form_source": "fitness_checklist_page",
+        "marketing_choice": true,
+        "permission_status": "confirmed",
+        "wording_version": "studioflow-four-tips-v1",
+        "confirmed_at": "2026-11-02T09:00:00Z",
+        "unsubscribed": false,
+        "delivery_eligible": true,
+        "booking_state": "none",
+        "assessment_booked_at": null,
+        "prior_enrollment": false,
+        "request_submitted": true
+      },
+      "changes": [],
+      "expected_days": [
+        0,
+        2,
+        4,
+        7
+      ]
+    },
+    {
+      "name": "unknown-unsubscribe",
+      "contact": {
+        "accepted": true,
+        "contact_id": "T01",
+        "form_source": "fitness_checklist_page",
+        "marketing_choice": true,
+        "permission_status": "confirmed",
+        "wording_version": "studioflow-four-tips-v1",
+        "confirmed_at": "2026-11-02T09:00:00Z",
+        "unsubscribed": null,
+        "delivery_eligible": true,
+        "booking_state": "none",
+        "assessment_booked_at": null,
+        "prior_enrollment": false
+      },
+      "changes": [],
+      "expected_days": []
+    },
+    {
+      "name": "missing-version",
+      "contact": {
+        "accepted": true,
+        "contact_id": "T01",
+        "form_source": "fitness_checklist_page",
+        "marketing_choice": true,
+        "permission_status": "confirmed",
+        "wording_version": null,
+        "confirmed_at": "2026-11-02T09:00:00Z",
+        "unsubscribed": false,
+        "delivery_eligible": true,
+        "booking_state": "none",
+        "assessment_booked_at": null,
+        "prior_enrollment": false
+      },
+      "changes": [],
+      "expected_days": []
+    },
+    {
+      "name": "missing-confirm-time",
+      "contact": {
+        "accepted": true,
+        "contact_id": "T01",
+        "form_source": "fitness_checklist_page",
+        "marketing_choice": true,
+        "permission_status": "confirmed",
+        "wording_version": "studioflow-four-tips-v1",
+        "confirmed_at": null,
+        "unsubscribed": false,
+        "delivery_eligible": true,
+        "booking_state": "none",
+        "assessment_booked_at": null,
+        "prior_enrollment": false
+      },
+      "changes": [],
+      "expected_days": []
+    },
+    {
+      "name": "revoked",
+      "contact": {
+        "accepted": true,
+        "contact_id": "T01",
+        "form_source": "fitness_checklist_page",
+        "marketing_choice": true,
+        "permission_status": "confirmed",
+        "wording_version": "studioflow-four-tips-v1",
+        "confirmed_at": "2026-11-02T09:00:00Z",
+        "unsubscribed": false,
+        "delivery_eligible": true,
+        "booking_state": "none",
+        "assessment_booked_at": null,
+        "prior_enrollment": false
+      },
+      "changes": [
+        {
+          "day": 3,
+          "permission_status": "revoked"
+        }
+      ],
+      "expected_days": [
+        0,
+        2
+      ]
+    },
+    {
+      "name": "inconsistent-booking",
+      "contact": {
+        "accepted": true,
+        "contact_id": "T01",
+        "form_source": "fitness_checklist_page",
+        "marketing_choice": true,
+        "permission_status": "confirmed",
+        "wording_version": "studioflow-four-tips-v1",
+        "confirmed_at": "2026-11-02T09:00:00Z",
+        "unsubscribed": false,
+        "delivery_eligible": true,
+        "booking_state": "none",
+        "assessment_booked_at": "2026-11-05T09:00:00Z",
+        "prior_enrollment": false
+      },
+      "changes": [],
+      "expected_days": []
+    },
+    {
+      "name": "already-booked",
+      "contact": {
+        "accepted": true,
+        "contact_id": "T01",
+        "form_source": "fitness_checklist_page",
+        "marketing_choice": true,
+        "permission_status": "confirmed",
+        "wording_version": "studioflow-four-tips-v1",
+        "confirmed_at": "2026-11-02T09:00:00Z",
+        "unsubscribed": false,
+        "delivery_eligible": true,
+        "booking_state": "booked",
+        "assessment_booked_at": "2026-11-01T09:00:00Z",
+        "prior_enrollment": false
+      },
+      "changes": [],
+      "expected_days": []
+    }
+  ],
+  "harbor_mock_observations": [
+    {
+      "item": 1,
+      "observed": "Opening: Small-group Pilates for beginners. Audience and service both named.",
+      "present": true,
+      "clear": true
+    },
+    {
+      "item": 2,
+      "observed": "Intro Trial is named, but eligibility and what is included are not explained.",
+      "present": true,
+      "clear": false
+    },
+    {
+      "item": 3,
+      "observed": "One Request the intro trial button, linked to the request form in the mock description.",
+      "present": true,
+      "clear": true
+    },
+    {
+      "item": 4,
+      "observed": "Bare input boxes: no labels or explanation of which are required.",
+      "present": false,
+      "clear": false
+    },
+    {
+      "item": 5,
+      "observed": "Mock confirmation states Request received, names receipt review and provides a recovery link.",
+      "present": true,
+      "clear": true
+    },
+    {
+      "item": 6,
+      "observed": "The page says trusted by everyone without showing process evidence or a sample.",
+      "present": true,
+      "clear": false
+    },
+    {
+      "item": 7,
+      "observed": "No explanation of what options remain after the request is received.",
+      "present": false,
+      "clear": false
+    }
+  ]
+}

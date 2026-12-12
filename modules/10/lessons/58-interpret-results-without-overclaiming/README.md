@@ -8,9 +8,9 @@ Evaluate the supplied 5% versus 7% example using absolute difference, relative c
 
 ## Materials
 
-- [Comparison worksheet](resources/01-Comparison-worksheet.txt) — Paste this tab-separated worksheet into A1 of a blank Google Sheet; format D2:D3 and J3 as Percent.
-
-- [Worked workbook and inference-boundary guide](practice/README.md) — Session ratios remain descriptive unless independent binary units and design are verified.
+- [Existing guarded workbook and inference-boundary guide](practice/README.md) — **Start here for the supplied session aggregates.** Keep the design gate Not verified and the interval blank without genuine design evidence. This workbook, TSV and handout are unchanged.
+- [Existing comparison worksheet](resources/01-Comparison-worksheet.txt) — The safer companion formulas and default gate, not all the original formula text typed in the source.
+- [Source-conditional classroom guide](practice/source-conditional-guide.md), [exact source grid](practice/source-conditional-comparison-grid.tsv) and [completed conditional demonstration](practice/source-conditional-comparison.xlsx) — A separately labeled numerical illustration of the source formulas and conditional interval. **No actual independence is asserted.** Costs, downstream outcomes and design evidence remain blank.
 
 ## Check your understanding
 

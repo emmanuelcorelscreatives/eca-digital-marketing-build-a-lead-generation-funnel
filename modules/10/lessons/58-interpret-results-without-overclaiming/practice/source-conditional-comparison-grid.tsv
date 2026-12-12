@@ -1,0 +1,10 @@
+Variant	Sessions	Leads	Lead rate	Media cost	Cost per lead	Qualified leads	Customers	Check	Value
+A	200	10	=C2/B2		=IF(E2="","",IFERROR(E2/C2,""))			Absolute lift (pp)	=100*(D3-D2)
+B	200	14	=C3/B3		=IF(E3="","",IFERROR(E3/C3,""))			Relative lift	=(D3-D2)/D2
+								Review end
+								Assignment unit
+								Source mix comparable?
+								Qualification rule
+								Follow-up window
+								Approx. 95% lower (pp)	=100*((D3-D2)-1.96*SQRT(D2*(1-D2)/B2+D3*(1-D3)/B3))
+								Approx. 95% upper (pp)	=100*((D3-D2)+1.96*SQRT(D2*(1-D2)/B2+D3*(1-D3)/B3))
