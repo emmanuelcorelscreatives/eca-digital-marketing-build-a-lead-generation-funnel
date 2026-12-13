@@ -1,6 +1,22 @@
 """NEW offline reference rules. No network, filesystem persistence or email."""
+from datetime import datetime
+import re
+
 DAYS = (0, 2, 4, 7)
 VERSION = 'studioflow-four-tips-v1'
+
+
+def confirmation_time_present(value):
+    """Validate timestamp syntax, not the truth of a permission record."""
+    if not isinstance(value, str) or not re.fullmatch(
+            r'\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(?:\.\d{1,6})?(?:Z|[+-]\d{2}:[0-5]\d)',
+            value, flags=re.ASCII):
+        return False
+    try:
+        parsed = datetime.fromisoformat(value.replace('Z', '+00:00'))
+        return parsed.utcoffset() is not None
+    except ValueError:
+        return False
 
 
 def source_map(value):
@@ -13,7 +29,7 @@ def eligible(c):
             and c.get('marketing_choice') is True
             and c.get('permission_status') == 'confirmed'
             and c.get('wording_version') == VERSION
-            and isinstance(c.get('confirmed_at'), str) and bool(c['confirmed_at'])
+            and confirmation_time_present(c.get('confirmed_at'))
             and c.get('unsubscribed') is False
             and c.get('delivery_eligible') is True
             and c.get('booking_state') == 'none'

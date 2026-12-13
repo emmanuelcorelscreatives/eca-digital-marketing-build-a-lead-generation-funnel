@@ -39,7 +39,7 @@ permission record with a tag or purchase plan capacity without authorization.
 | marketing_choice | Explicit true/false separate from request | False/unknown means requested asset only |
 | permission_status | `confirmed` only after required opt-in step | Pending/revoked/unknown blocks marketing |
 | wording_version | `studioflow-four-tips-v1` snapshot actually shown | Wrong/missing blocks entry; never fabricate history |
-| confirmed_at | Source-provided confirmation timestamp | Blank blocks entry; request time is not confirmation time |
+| confirmed_at | Source-provided confirmation timestamp | Blank/malformed blocks entry; request time is not confirmation time |
 | unsubscribed | Explicit false at eligibility; true on withdrawal | Unknown blocks; true immediately stops later markers |
 | delivery_eligible | Authoritative no suppression/bounce problem | Unknown/false blocks marketing; retains historical events |
 | booking_state | Explicit `none` or `booked`; unknown distinct | Unknown blocks; booked stops before next message |
@@ -52,6 +52,23 @@ booking record/time; false must explicitly map to none. A missing field is
 unknown, not false. MailerLite converted-group membership can test exits but
 must be linked to the real chosen goal before operational use. Payment and
 qualification are separate events and do not derive from resource activity.
+
+For this local model, map `confirmed_at` to an ISO timestamp with date, `T`,
+hours:minutes:seconds, optional 1–6 fractional digits and explicit `Z` or numeric
+timezone offset (for example `2026-11-02T09:00:00Z`). Preserve the original
+provider record privately; do not guess a timezone or substitute request time.
+A syntactically valid value does not prove confirmation, ownership or chronology.
+Missing or malformed values block entry and stop later markers if introduced
+during the sequence. To test this field without changing the supplied fixtures:
+
+```sh
+python3 -B practice/studioflow/check_confirmation_time.py
+```
+
+This focused exercise copies the confirmed contact, replaces its timestamp,
+then checks entry and day-2 invalidation. Expected: malformed values emit no
+entry markers; day-2 invalidation retains only day 0; valid supplied timestamps
+retain days 0,2,4,7. Requested checklist access remains independent of marketing.
 
 ## Acceptance/reconciliation procedure
 
